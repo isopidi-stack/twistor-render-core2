@@ -7,6 +7,8 @@ The native mathematical core is projective twistor geometry, not triangle tessel
 - [Research continuity and next experiment](docs/CONTINUITY.md)
 - [M17–M19 continuity](docs/CONTINUITY_M17_M19.md)
 - [M20 precision continuity](docs/CONTINUITY_M20.md)
+- [Linked spatial-temporal network V2](research/LINKED_V2/README.md)
+- [Linked V2 continuity](docs/CONTINUITY_LINKED_V2.md)
 - [Connected encoder/decoder V1](research/CONNECTED_V1/README.md)
 - [Integration map](research/CONNECTED_V1/MODULE_MAP.md)
 - [Connected V1 continuity](docs/CONTINUITY_CONNECTED_V1.md)

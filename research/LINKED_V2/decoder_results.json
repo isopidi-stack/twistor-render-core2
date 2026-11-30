@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "directRandomAccess": 1600,
+    "alternatePath": 1600,
+    "observerAnchorRecovery": 6400,
+    "multiscaleResidualRecovery": 1200
+  },
+  "residualStats": {
+    "vectors": 1200,
+    "nonzero": 1200,
+    "nonzeroComponents": [
+      0,
+      0,
+      0,
+      1200,
+      0,
+      0,
+      0
+    ],
+    "maxAbsNumerator": "84"
+  },
+  "qualification": "Reads serialized recipe coefficients rather than hardcoded source formulas. Direct graph traversal from any supplied known anchor, with additive inverse edges; not optical time reversal. Recursive 1D midpoint interpolation per row uses exact residuals; no KAN training or fractal surface theorem."
+}
