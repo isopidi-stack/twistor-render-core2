@@ -1,0 +1,14 @@
+{
+  "pixels": 12544,
+  "point_sources": 240,
+  "incidence_vs_cartesian_max_abs": 1.417754802446325e-13,
+  "rescale_max_abs": 4.440892098500626e-16,
+  "translation_max_abs": 4.440892098500626e-16,
+  "su22_metric_max_abs": 0.0,
+  "veronese_equivariance_max_abs": 1.0658719261875216e-14,
+  "projective_recovery_max_abs": 0.0,
+  "quadratic_observer_max_abs": 7.105427357601002e-15,
+  "incidence_seconds_single_run": 0.13975291899987496,
+  "cartesian_seconds_single_run": 0.01562732499996855,
+  "rescaled_seconds_single_run": 0.12916301899986138
+}
