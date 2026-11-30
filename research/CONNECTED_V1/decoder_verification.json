@@ -1,0 +1,9 @@
+{
+  "framesExact": 121,
+  "raysExact": 3025,
+  "relationalViewsExact": 6050,
+  "liftsExact": 3025,
+  "negativeTimeFrames": 60,
+  "invalidTimeRequestsRejected": 4,
+  "qualification": "Separate decoder reads serialized published recipe, no hidden core closures or per-frame payload. Compares every event, plane, phase, ray, two relational vectors and degree-2 lift exactly against freshly materialized encoder reference. Reference instrumentation adds snapshots only."
+}

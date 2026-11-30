@@ -1,12 +1,15 @@
 # Twistor Render Core 2 — Argon successor
 
-**Ad veritatem.** Exploratory research through M21 (2026-11-30).
+**Ad veritatem.** Exploratory research through M21 and connected reference V1 (2026-11-30).
 
 The native mathematical core is projective twistor geometry, not triangle tessellation or a raster Z-buffer. Preserve geometric information and mathematical correctness before performance. The application layer may build on this core; it must not dictate its mathematics.
 
 - [Research continuity and next experiment](docs/CONTINUITY.md)
 - [M17–M19 continuity](docs/CONTINUITY_M17_M19.md)
 - [M20 precision continuity](docs/CONTINUITY_M20.md)
+- [Connected encoder/decoder V1](research/CONNECTED_V1/README.md)
+- [Integration map](research/CONNECTED_V1/MODULE_MAP.md)
+- [Connected V1 continuity](docs/CONTINUITY_CONNECTED_V1.md)
 - [M21 optical enclosure laboratory](research/M21/README.md)
 - [M21 continuity](docs/CONTINUITY_M21.md)
 - [M20 precision laboratory](research/M20/README.md)
