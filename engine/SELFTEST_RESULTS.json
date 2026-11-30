@@ -1,0 +1,196 @@
+{
+  "counts": {
+    "incidence": 81,
+    "event recovery": 81,
+    "future null propagation": 81,
+    "chart transition": 484,
+    "translation": 81,
+    "boundary rank": 1,
+    "finite chart boundary rejection": 1,
+    "boundary inverse": 1,
+    "relational inverse": 12,
+    "relational cocycle": 12,
+    "transported form": 12,
+    "Veronese recovery": 72,
+    "invalid lift rejected": 12,
+    "cross-ratio covariance": 12,
+    "extreme chain": 5,
+    "dual pairing": 5,
+    "active Doppler": 1,
+    "future observer closure": 1,
+    "stable invisible subspace": 1,
+    "pose identities": 5,
+    "pose rigid action": 5,
+    "rational local roundtrip": 1715,
+    "ray-depth residual replay": 45,
+    "mixed differences": 7,
+    "escape replay": 1,
+    "padding rejection": 1,
+    "nontransitive group": 1,
+    "hierarchy floor": 1,
+    "visibility": 1,
+    "admission": 1,
+    "constant source optical identity": 1,
+    "persistent refinement": 1,
+    "different optical expression rejected": 1,
+    "numerical optical diagnostic": 1,
+    "bounded render": 1,
+    "serialized render evidence": 1,
+    "capture end-to-end": 1,
+    "atlas end-to-end": 1
+  },
+  "total": 2747,
+  "render": {
+    "width": 5,
+    "height": 5,
+    "unresolved": 0,
+    "pixels": [
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        249,
+        249
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ]
+    ]
+  },
+  "mixedOptical": {
+    "coarse": [
+      6.190124870075313e-46,
+      0.3444232837715569,
+      0.17221164188577845,
+      0.3444232837715569
+    ],
+    "refined": [
+      2.1398161772222056e-45,
+      0.09343340908251635,
+      0.046716704541258175,
+      0.09343340908251635
+    ],
+    "numerical": [
+      0.0013685196779174027,
+      0.1714377408623673,
+      0.912912609890899,
+      0.8271937394597215
+    ]
+  },
+  "qualification": "Internal finite synthetic controls, exact rational identities and bounded static model; midpoint diagnostic is not an independent rigorous oracle. No workstation or commercial qualification."
+}

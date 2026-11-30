@@ -1,0 +1,25 @@
+# Consolidated core versus historical experiments
+
+The engine is one mathematical API, not an assertion that the complete earlier research stack has been ported. Historical files remain at their original paths. The parent checkpoint is 1d18397311788a8b1b1c74191c9ef50ffa267ab9.
+
+| Research lineage | Current engine | Retained / open |
+|---|---|---|
+| PAOHA v0.1–0.11 | Exact finite adjoint history and observer closure; interval operator composition | Nonlinear reflections, grazing, harmonic observers, full history jet and adaptive meeting separate |
+| M1/M2 | Exact CP3 incidence, event plane, lifts | Collective polynomial moment optimization separate |
+| M3–M5 | Exact coordinate recovery, base preserved | Robinson nonlinear congruence, algebraic radial moments not ported |
+| M6/M7 | Observer-specific evaluation | Bessel expansion, separable detector kernels separate |
+| M8–M10 | Continuous Gaussian finite depth, mixed emission bounds, persistent whole-history refinement | Half-infinite model, adaptive cell tree not ported |
+| M11–M13 | Explicit unresolved state | Cone culling, curvature and differential jets not ported |
+| M14/M14B | Native ray to bounded static material observation, exact transform chains | Historical scene renderer and VTK/animation, large boosts numerical backend separate |
+| M15/M16A | Exact all-six plane charts, rational local rotations, exact Lorentz map and Doppler ratio | Full multiscale precision selection, physical radiance laws not wired |
+| M16B | Exact factor chains, bounded cross ratio | Stable numerical Cartan algorithm and physical moving-medium model separate |
+| M17–M19 | Relational frames, Hermitian forms, exact atlas and optical bridge | Full intrinsic conformal scene and moving observer visual replay separate; see continuity |
+| M20 | Exact arithmetic, lift recovery/image constraint, precision admission | Adaptive backend selection and full lifted operator algebra separate |
+| M21 | Outward interval exp/erf, finite static Gaussian transfer, continuous color groups and display admission | Independent 256-bit verifier remains historical; new generalized grouping needs external audit |
+| CONNECTED_V1 | Explicit event time, transform chains, dual histories | Dynamic scene generator API beyond caller-supplied exact events pending |
+| LINKED_V2 | Exact differences, grouping/residuals, serialization | General arbitrary transport graph and KAN pending |
+| PLY_BENCH_V3 | Exact numeric capture codec | Historical PLY reader and custom LZ not ported; actual file adapters pending |
+| Real Steps 1–7 | Exact ray depth, packed residuals, camera pose, capture and atlas reference, conservative visibility/clique primitives | Full scale private capture replay not run; historical Step7 audit findings open |
+| Step 8+ | Rational local rotation theorem, nested addressing, complete XYZ atlas decoder | Fit real patch frames, preserve full acquisition attrs, count payloads, holonomy, KAN, new views pending |
+
+Sources of proof and replay: ../research, ../paoha, ../docs/INVARIANTS.md, MATH.md, selftest.js, FINDINGS.md. Old publication caveats in ../docs/PUBLICATION_STATUS.md are still binding. No deletion of historical evidence, no claim that missing large archives are on GitHub.

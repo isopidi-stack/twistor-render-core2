@@ -1,0 +1,15 @@
+{
+  "name": "argon-mathematical-reference",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Penrose-inspired recoverable geometry and bounded optical observations",
+  "main": "argon.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node selftest.js",
+    "demo": "node demo.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

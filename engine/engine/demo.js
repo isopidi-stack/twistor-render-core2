@@ -1,0 +1,13 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path");
+const a=require("./argon.js").engine(),q=a.Q,c=a.C;
+const X=a.event([q(0n),q(0n),q(0n)]);
+const src={center:[q(0n),q(0n),q(2n)],axis:[q(0n),q(0n),q(1n)],width:q(1n,3n),length:q(1n,2n),weight:q(3n),color:[q(0n),q(1n),q(1n)]};
+const spins=[];
+for(let y=-2;y<=2;y++)for(let x=-2;x<=2;x++)spins.push([c(q(1n)),c(q(BigInt(x),20n),q(BigInt(y),20n))]);
+const frame=a.renderFrame(X,spins,[src],5,5,{intervals:4,end:q(4n)});
+const out=path.resolve("argon_demo");
+fs.mkdirSync(out);
+fs.writeFileSync(path.join(out,"observation.json"),a.encodeState(frame),{flag:"wx"});
+if(!frame.unresolved)fs.writeFileSync(path.join(out,"view.ppm"),"P3\n5 5\n255\n"+frame.pixels.map(p=>p.join(" ")).join("\n")+"\n",{flag:"wx"});
+console.log(JSON.stringify({output:out,unresolved:frame.unresolved,ppmWritten:frame.unresolved===0}));

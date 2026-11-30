@@ -1,6 +1,22 @@
-# Twistor Render Core 2 — Argon successor
+# ARGON — Twistor Render Core 2
 
-**Ad veritatem.** Exploratory research through M21 and connected reference V1 (2026-11-30).
+**Ad veritatem.** Consolidated mathematical reference engine (2026-11-30).
+
+## Start with the engine
+
+**Truth before pixels.** One dependency-free mathematical core for exact projective geometry, recoverable capture representations, observer transport and interval-bounded continuous optical observations. 2,747 fresh internal regression assertions; a working tiny bounded reference render. Not a production or certified renderer.
+
+- [Engine README and architecture](engine/README.md)
+- [Standalone mathematical module](engine/argon.js)
+- [Governing mathematics and proofs](engine/MATH.md)
+- [API and examples](engine/API.md)
+- [Research findings, including real capture reports and negative results](engine/FINDINGS.md)
+- [Recovery anchor — start here in a new chat](engine/START_HERE.md)
+- [Integration map and open work](engine/MODULE_MAP.md)
+
+Run from engine/: `node selftest.js`, then `node demo.js` in a clean output directory.
+
+The historical research below is preserved.
 
 The native mathematical core is projective twistor geometry, not triangle tessellation or a raster Z-buffer. Preserve geometric information and mathematical correctness before performance. The application layer may build on this core; it must not dictate its mathematics.
 
@@ -33,4 +49,4 @@ The branch includes a verified text-source checkpoint, not the complete binary a
 
 ## Running the latest experiment
 
-For M21, see research/M21/README.md for the three Node.js entrypoints and archived interval evidence. For M20, see research/M20/README.md and the four Node.js entrypoints. For the historical M16-B experiment, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.
+For the consolidated reference see engine/README.md. For M21, see research/M21/README.md for the three Node.js entrypoints and archived interval evidence. For M20, see research/M20/README.md and the four Node.js entrypoints. For the historical M16-B experiment, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.
