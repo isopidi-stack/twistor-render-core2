@@ -1,0 +1,16 @@
+{
+  "states": 91,
+  "referenceFrames": 3,
+  "counts": {
+    "fullCP3Recovery": 273,
+    "nullAndNonNullHermitianIdentity": 273,
+    "complexProjectiveGauge": 273,
+    "quadraticLiftRecovery": 1036,
+    "quadraticVeroneseMinor": 9828,
+    "frameTransition": 819,
+    "symmetricSquareCovariance": 819,
+    "liftCocycle": 2457,
+    "phaseLossCounterexample": 3
+  },
+  "qualification": "Exact Gaussian-integer arithmetic; C and B use common homogeneous factors, Hermitian identity includes squared determinant scale. Non-null states included deliberately."
+}

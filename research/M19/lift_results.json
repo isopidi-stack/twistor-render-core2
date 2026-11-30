@@ -1,0 +1,10 @@
+{
+  "states": 51,
+  "frames": 3,
+  "count": 153,
+  "maxRecovery": 1.310885510054265e-16,
+  "maxDirection": 8.537615059367454e-14,
+  "maxLiftVsRelational": 4.707345624410664e-14,
+  "maxNull": 1.661210383595304e-15,
+  "qualification": "Ten symmetric complex coordinates; lifted quadratic contractions sum over full symmetric tensor index pairs; no recovery needed for evaluating the direction ratio. Sampled scene axes and three brightest camera rays, not all pixels."
+}
