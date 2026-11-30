@@ -13,3 +13,6 @@ The historical pin is 1d18397311788a8b1b1c74191c9ef50ffa267ab9. Current checkpoi
 
 ## Latest workstation continuation (2026-11-30)
 Read STEP8_WORKSTATION.md before continuing from item 5. Owner reports completed Morton/local SVD experiment, corrected count 698,968 including 284 boundary-straddling nodes, foreground payload 8,787,405 B vs 9,335,572 B. Do not confuse the Morton payload with exact rational atlas storage; old group audit, serialized rational replay and height ambiguity remain open. Workstation cloned the engine checkpoint successfully, but Windows selftest/demo not yet shown. Fix interactive PowerShell guard; do not overwrite pinned local checkout or private capture.
+
+## Windows reproduction update (2026-12-01)
+Owner reports successful Node.js v26.13.1 execution of the full 2,747-assertion reference suite and 5x5 demo (25 admitted, zero unresolved, PPM written). See [WINDOWS_VALIDATION.md](WINDOWS_VALIDATION.md) for scope and [WINDOWS_REPORTED.json](WINDOWS_REPORTED.json) for reconciled results. The previous workstation execution blocker is closed for this reported finite suite only; independent audit, full shoe atlas and commercial qualification remain open. Original code and historical result text unchanged.

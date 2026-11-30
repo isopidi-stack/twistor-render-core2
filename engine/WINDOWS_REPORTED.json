@@ -1,0 +1,223 @@
+{
+  "evidence": "Owner-supplied terminal output, 2026-12-01 local time; not a separately observed run by assistant",
+  "environment": {
+    "os": "Windows",
+    "node": "v26.13.1"
+  },
+  "previously_verified_checkout": "7819db5bea5e57de521db32237de179d4f6f791d",
+  "checkout_rehashed_in_this_run": false,
+  "counts": {
+    "incidence": 81,
+    "event recovery": 81,
+    "future null propagation": 81,
+    "chart transition": 484,
+    "translation": 81,
+    "boundary rank": 1,
+    "finite chart boundary rejection": 1,
+    "boundary inverse": 1,
+    "relational inverse": 12,
+    "relational cocycle": 12,
+    "transported form": 12,
+    "Veronese recovery": 72,
+    "invalid lift rejected": 12,
+    "cross-ratio covariance": 12,
+    "extreme chain": 5,
+    "dual pairing": 5,
+    "active Doppler": 1,
+    "future observer closure": 1,
+    "stable invisible subspace": 1,
+    "pose identities": 5,
+    "pose rigid action": 5,
+    "rational local roundtrip": 1715,
+    "ray-depth residual replay": 45,
+    "mixed differences": 7,
+    "escape replay": 1,
+    "padding rejection": 1,
+    "nontransitive group": 1,
+    "hierarchy floor": 1,
+    "visibility": 1,
+    "admission": 1,
+    "constant source optical identity": 1,
+    "persistent refinement": 1,
+    "different optical expression rejected": 1,
+    "numerical optical diagnostic": 1,
+    "bounded render": 1,
+    "serialized render evidence": 1,
+    "capture end-to-end": 1,
+    "atlas end-to-end": 1
+  },
+  "total": 2747,
+  "render": {
+    "width": 5,
+    "height": 5,
+    "unresolved": 0,
+    "pixels": [
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        249,
+        249
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        244,
+        244
+      ],
+      [
+        0,
+        236,
+        236
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        216,
+        216
+      ],
+      [
+        0,
+        203,
+        203
+      ],
+      [
+        0,
+        163,
+        163
+      ]
+    ]
+  },
+  "mixedOptical": {
+    "coarse": [
+      6.190124870075313e-46,
+      0.3444232837715569,
+      0.17221164188577845,
+      0.3444232837715569
+    ],
+    "refined": [
+      2.1398161772222056e-45,
+      0.09343340908251635,
+      0.046716704541258175,
+      0.09343340908251635
+    ],
+    "numerical": [
+      0.001368519677917403,
+      0.17143774086236732,
+      0.9129126098908992,
+      0.8271937394597215
+    ]
+  },
+  "demo": {
+    "directory": "engine/argon_demo",
+    "unresolved": 0,
+    "ppmWritten": true
+  },
+  "reported_exit_guards_passed": true,
+  "comparison_to_published_report": {
+    "counts": true,
+    "sum": true,
+    "render": true,
+    "coarse": true,
+    "refined": true,
+    "midpoint_exact": false,
+    "midpoint_max_abs_difference": 2.220446049250313e-16
+  },
+  "published_midpoint_reference": [
+    0.0013685196779174027,
+    0.1714377408623673,
+    0.912912609890899,
+    0.8271937394597215
+  ]
+}

@@ -43,3 +43,6 @@ Fresh suite 2747 compound assertions: 81 event/null/future propagation cases eac
 
 ## Step 8 workstation report update
 See [STEP8_WORKSTATION.md](STEP8_WORKSTATION.md) and [STEP8_REPORTED.json](STEP8_REPORTED.json). The earlier Step8 'not yet executed' section is the historical pre-run position. Owner now reports a completed floating-frame/Morton experiment, 698,968 foreground anchors, 1,405,032 observations and 5.87% foreground Morton geometry payload reduction. Actual rational atlas replay and full storage accounting remain open. No new engine or capture execution by assistant.
+
+## Windows reproduction update (2026-12-01)
+Owner reports successful Node.js v26.13.1 execution of the full 2,747-assertion reference suite and 5x5 demo (25 admitted, zero unresolved, PPM written). See [WINDOWS_VALIDATION.md](WINDOWS_VALIDATION.md) for scope and [WINDOWS_REPORTED.json](WINDOWS_REPORTED.json) for reconciled results. The previous workstation execution blocker is closed for this reported finite suite only; independent audit, full shoe atlas and commercial qualification remain open. Original code and historical result text unchanged.
