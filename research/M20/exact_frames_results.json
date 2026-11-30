@@ -1,0 +1,81 @@
+{
+  "states": 51,
+  "counts": {
+    "rankAndAdjugate": 3,
+    "representedStateRecovery": 153,
+    "hermitianForms": 765,
+    "frameTransitions": 459,
+    "independentSourceGauge": 153
+  },
+  "referenceCoordinateSize": [
+    {
+      "frame": 0,
+      "maxNumeratorBits": 110,
+      "minBinaryExponent": -106,
+      "maxBinaryExponent": 0
+    },
+    {
+      "frame": 1,
+      "maxNumeratorBits": 274,
+      "minBinaryExponent": -270,
+      "maxBinaryExponent": 0
+    },
+    {
+      "frame": 2,
+      "maxNumeratorBits": 493,
+      "minBinaryExponent": -488,
+      "maxBinaryExponent": 0
+    }
+  ],
+  "chain": [
+    {
+      "scaleExponent": 10,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": 0,
+      "binary64Finite": true,
+      "maxExactMantissaBits": 48
+    },
+    {
+      "scaleExponent": 26,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": 0.8987645874963622,
+      "binary64Finite": true,
+      "maxExactMantissaBits": 112
+    },
+    {
+      "scaleExponent": 53,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": 0.8987645841808508,
+      "binary64Finite": true,
+      "maxExactMantissaBits": 220
+    },
+    {
+      "scaleExponent": 100,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": 0.8987645841808508,
+      "binary64Finite": true,
+      "maxExactMantissaBits": 408
+    },
+    {
+      "scaleExponent": 500,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": null,
+      "binary64Finite": false,
+      "maxExactMantissaBits": 2008
+    },
+    {
+      "scaleExponent": 1000,
+      "exactNullAfterEachStep": true,
+      "exactInverse": true,
+      "binary64RoundTripProjectiveError": null,
+      "binary64Finite": false,
+      "maxExactMantissaBits": 4008
+    }
+  ],
+  "qualification": "Reference frames reconstructed from exact represented source and Y components, common denominator clearing, no rounded inverses. Exact finite represented states, not exact physical geometry. Each upper/lower shear is a structured SU(2,2) generator; binary64 sequential evaluation compared against exact dyadic chain. No physical radiance transform."
+}

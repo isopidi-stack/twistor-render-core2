@@ -1,0 +1,397 @@
+{
+  "exact": [
+    {
+      "degree": 2,
+      "ambientProjectiveDimension": 9,
+      "coordinates": 10,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 1152,
+        "firstShearCovariance": 240,
+        "secondShearCovariance": 240,
+        "inverseChain": 240,
+        "gauge": 240
+      }
+    },
+    {
+      "degree": 3,
+      "ambientProjectiveDimension": 19,
+      "coordinates": 20,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 2880,
+        "firstShearCovariance": 480,
+        "secondShearCovariance": 480,
+        "inverseChain": 480,
+        "gauge": 480
+      }
+    },
+    {
+      "degree": 4,
+      "ambientProjectiveDimension": 34,
+      "coordinates": 35,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 5760,
+        "firstShearCovariance": 840,
+        "secondShearCovariance": 840,
+        "inverseChain": 840,
+        "gauge": 840
+      }
+    },
+    {
+      "degree": 6,
+      "ambientProjectiveDimension": 83,
+      "coordinates": 84,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 16128,
+        "firstShearCovariance": 2016,
+        "secondShearCovariance": 2016,
+        "inverseChain": 2016,
+        "gauge": 2016
+      }
+    },
+    {
+      "degree": 8,
+      "ambientProjectiveDimension": 164,
+      "coordinates": 165,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 34560,
+        "firstShearCovariance": 3960,
+        "secondShearCovariance": 3960,
+        "inverseChain": 3960,
+        "gauge": 3960
+      }
+    },
+    {
+      "degree": 10,
+      "ambientProjectiveDimension": 285,
+      "coordinates": 286,
+      "states": 24,
+      "counts": {
+        "projectiveRecovery": 80,
+        "quadraticBinomialConstraints": 63360,
+        "firstShearCovariance": 6864,
+        "secondShearCovariance": 6864,
+        "inverseChain": 6864,
+        "gauge": 6864
+      }
+    }
+  ],
+  "scales": [
+    {
+      "degree": 2,
+      "offsetExponent": 20,
+      "monomials": 10,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 2,
+      "offsetExponent": 180,
+      "monomials": 10,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 2,
+      "offsetExponent": 400,
+      "monomials": 10,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 2,
+      "offsetExponent": 600,
+      "monomials": 10,
+      "underflowedNonzeroMonomials": 6,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 2,
+      "offsetExponent": 1000,
+      "monomials": 10,
+      "underflowedNonzeroMonomials": 6,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 2,
+      "commonScaleExponent": -400,
+      "monomials": 10,
+      "rawNonfinite": 0,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 2,
+      "commonScaleExponent": 400,
+      "monomials": 10,
+      "rawNonfinite": 0,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 3,
+      "offsetExponent": 20,
+      "monomials": 20,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 3,
+      "offsetExponent": 180,
+      "monomials": 20,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 3,
+      "offsetExponent": 400,
+      "monomials": 20,
+      "underflowedNonzeroMonomials": 10,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 3,
+      "offsetExponent": 600,
+      "monomials": 20,
+      "underflowedNonzeroMonomials": 16,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 3,
+      "offsetExponent": 1000,
+      "monomials": 20,
+      "underflowedNonzeroMonomials": 16,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 3,
+      "commonScaleExponent": -400,
+      "monomials": 20,
+      "rawNonfinite": 0,
+      "rawZero": 20,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 3,
+      "commonScaleExponent": 400,
+      "monomials": 20,
+      "rawNonfinite": 19,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 4,
+      "offsetExponent": 20,
+      "monomials": 35,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 4,
+      "offsetExponent": 180,
+      "monomials": 35,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 4,
+      "offsetExponent": 400,
+      "monomials": 35,
+      "underflowedNonzeroMonomials": 25,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 4,
+      "offsetExponent": 600,
+      "monomials": 35,
+      "underflowedNonzeroMonomials": 31,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 4,
+      "offsetExponent": 1000,
+      "monomials": 35,
+      "underflowedNonzeroMonomials": 31,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 4,
+      "commonScaleExponent": -400,
+      "monomials": 35,
+      "rawNonfinite": 0,
+      "rawZero": 35,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 4,
+      "commonScaleExponent": 400,
+      "monomials": 35,
+      "rawNonfinite": 35,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 6,
+      "offsetExponent": 20,
+      "monomials": 84,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 6,
+      "offsetExponent": 180,
+      "monomials": 84,
+      "underflowedNonzeroMonomials": 28,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 6,
+      "offsetExponent": 400,
+      "monomials": 84,
+      "underflowedNonzeroMonomials": 74,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 6,
+      "offsetExponent": 600,
+      "monomials": 84,
+      "underflowedNonzeroMonomials": 80,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 6,
+      "offsetExponent": 1000,
+      "monomials": 84,
+      "underflowedNonzeroMonomials": 80,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 6,
+      "commonScaleExponent": -400,
+      "monomials": 84,
+      "rawNonfinite": 0,
+      "rawZero": 84,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 6,
+      "commonScaleExponent": 400,
+      "monomials": 84,
+      "rawNonfinite": 84,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 8,
+      "offsetExponent": 20,
+      "monomials": 165,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 8,
+      "offsetExponent": 180,
+      "monomials": 165,
+      "underflowedNonzeroMonomials": 109,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 8,
+      "offsetExponent": 400,
+      "monomials": 165,
+      "underflowedNonzeroMonomials": 155,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 8,
+      "offsetExponent": 600,
+      "monomials": 165,
+      "underflowedNonzeroMonomials": 161,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 8,
+      "offsetExponent": 1000,
+      "monomials": 165,
+      "underflowedNonzeroMonomials": 161,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 8,
+      "commonScaleExponent": -400,
+      "monomials": 165,
+      "rawNonfinite": 0,
+      "rawZero": 165,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 8,
+      "commonScaleExponent": 400,
+      "monomials": 165,
+      "rawNonfinite": 165,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 10,
+      "offsetExponent": 20,
+      "monomials": 286,
+      "underflowedNonzeroMonomials": 0,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 10,
+      "offsetExponent": 180,
+      "monomials": 286,
+      "underflowedNonzeroMonomials": 230,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 10,
+      "offsetExponent": 400,
+      "monomials": 286,
+      "underflowedNonzeroMonomials": 276,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 10,
+      "offsetExponent": 600,
+      "monomials": 286,
+      "underflowedNonzeroMonomials": 282,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 10,
+      "offsetExponent": 1000,
+      "monomials": 286,
+      "underflowedNonzeroMonomials": 282,
+      "pivotRecoversAllBaseCoordinates": true
+    },
+    {
+      "degree": 10,
+      "commonScaleExponent": -400,
+      "monomials": 286,
+      "rawNonfinite": 0,
+      "rawZero": 286,
+      "normalizedAllRepresentable": true
+    },
+    {
+      "degree": 10,
+      "commonScaleExponent": 400,
+      "monomials": 286,
+      "rawNonfinite": 286,
+      "rawZero": 0,
+      "normalizedAllRepresentable": true
+    }
+  ],
+  "qualification": "Exact Gaussian-integer arithmetic checks specific complex linear shears and their inverses. Binary64 power-of-two stress retains all base coordinates via pivot, but some mathematically nonzero higher monomials round to zero. Common scaling is distinct from small relative coordinates. No new degrees of freedom."
+}

@@ -1,0 +1,202 @@
+{
+  "actualStates": 51,
+  "actualFrames": [
+    {
+      "frame": 0,
+      "samples": 51,
+      "dense": 8.604228440844963e-15,
+      "factorized": 6.938893903907228e-16,
+      "exactAccumulationRoundedDense": 3.774758283725532e-15,
+      "exactAccumulationRoundedFactors": 4.579669976578771e-16,
+      "direct": 1.1102230246251565e-16,
+      "maxNormCancellation": 138.91355983093896
+    },
+    {
+      "frame": 1,
+      "samples": 51,
+      "dense": 3.83026943495679e-14,
+      "factorized": 1.1102230246251565e-15,
+      "exactAccumulationRoundedDense": 4.596323321948148e-14,
+      "exactAccumulationRoundedFactors": 1.2212453270876722e-15,
+      "direct": 1.1102230246251565e-16,
+      "maxNormCancellation": 548.2649000964442
+    },
+    {
+      "frame": 2,
+      "samples": 51,
+      "dense": 3.064215547965432e-14,
+      "factorized": 2.3869795029440866e-15,
+      "exactAccumulationRoundedDense": 2.6867397195928788e-14,
+      "exactAccumulationRoundedFactors": 2.3314683517128287e-15,
+      "direct": 1.1102230246251565e-16,
+      "maxNormCancellation": 281.6977626166242
+    }
+  ],
+  "selection": {
+    "worstDense": 8.604228440844963e-15,
+    "worstFactor": 6.661338147750939e-16,
+    "worstExactFactor": 1.1102230246251565e-15,
+    "counts": [
+      38,
+      1,
+      12
+    ],
+    "oracleBestFactor": 5.551115123125783e-16
+  },
+  "stress": [
+    {
+      "k": 0,
+      "denseError": 0,
+      "denseNorm": 0.46875,
+      "denseCancellation": 25.533333333333335,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 10,
+      "denseError": 0,
+      "denseNorm": 0.46875,
+      "denseCancellation": 17903343.933333334,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 20,
+      "denseError": 0,
+      "denseNorm": 0.46875,
+      "denseCancellation": 18765006276745.535,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 26,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 30,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 40,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 2.220446049250313e-16,
+      "exactRoundedCoordinatesError": 0,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 50,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.2522522522522521,
+      "exactRoundedCoordinatesError": 0.25225225225225223,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 53,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 54,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 60,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 100,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 500,
+      "denseError": null,
+      "denseNorm": 0,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    },
+    {
+      "k": 1000,
+      "denseError": null,
+      "denseNorm": null,
+      "denseCancellation": null,
+      "factorizedError": 0.26666666666666666,
+      "exactRoundedCoordinatesError": 0.26666666666666666,
+      "retainedExactFactorsError": 0,
+      "exactCoordinateRecovery": true,
+      "exactNorm": 0.46875
+    }
+  ],
+  "rounding": {
+    "roundTrip": 9,
+    "ties": 4,
+    "ratios": 1024
+  },
+  "referenceDirection": [
+    -0.13333333333333333,
+    0.9333333333333333,
+    -0.3333333333333333
+  ],
+  "qualification": "Exact dyadic arithmetic and correctly rounded ratios for finite represented inputs; reference uses represented Z, not exact physical inputs. Dense Q and C/B in M19 are already rounded. Synthetic shear is a coordinate stress test, not a physical Lorentz transform. Selection uses norm contraction cancellation proxy only."
+}

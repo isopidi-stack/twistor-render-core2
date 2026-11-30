@@ -1,16 +1,20 @@
 # Twistor Render Core 2 — Argon successor
 
-**Ad veritatem.** Exploratory research through M16-B (2026-11-30).
+**Ad veritatem.** Exploratory research through M20 (2026-11-30).
 
 The native mathematical core is projective twistor geometry, not triangle tessellation or a raster Z-buffer. Preserve geometric information and mathematical correctness before performance. The application layer may build on this core; it must not dictate its mathematics.
 
 - [Research continuity and next experiment](docs/CONTINUITY.md)
+- [M17–M19 continuity](docs/CONTINUITY_M17_M19.md)
+- [M20 precision continuity](docs/CONTINUITY_M20.md)
+- [M20 precision laboratory](research/M20/README.md)
+- [M19 relational renderer](research/M19/README.md)
 - [Mathematical invariants](docs/INVARIANTS.md)
 - [Archive custody index](docs/ARCHIVE_SHA256.txt)
 - [M16-A: native atlas](research/M16A/README.md)
 - [M16-B: Cartan algebra, conformal observation and relativistic transfer](research/M16B/README.md)
 - [M16-B experiment](research/M16B/experiment.py) and [precision stress](research/M16B/precision.py)
-- [Milestones M1–M16B](research/)
+- [Research milestones](research/)
 
 Original upstream: [twistor-render-core at f0f11ad](https://github.com/isopidi-stack/twistor-render-core/tree/f0f11adb8b08306b60fc103e3cf09de4b251d5be). Founding contract: [15133ca](https://github.com/isopidi-stack/twistor-render-core2/blob/15133ca48a8b44e3ce8159e8d0a7e3586e63a38b/README.md).
 
@@ -20,4 +24,4 @@ The branch includes a verified text-source checkpoint, not the complete binary a
 
 ## Running the latest experiment
 
-From research/M16B, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.
+For M20, see research/M20/README.md and the four Node.js entrypoints. For the historical M16-B experiment, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.

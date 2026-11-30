@@ -1,0 +1,97 @@
+{
+  "states": 51,
+  "frames": 3,
+  "frameCases": 153,
+  "output": [
+    {
+      "epsilon": 1e-12,
+      "allDenseFrameCasesAccepted": 153,
+      "allFactorFrameCasesAccepted": 153,
+      "selectedDenseAccepted": 51,
+      "selectedFactorAccepted": 51,
+      "anyFactorAccepted": 51,
+      "originalDirectAccepted": 51,
+      "nearestBinary64Accepted": 51,
+      "nearestBinary64Insufficient": 0
+    },
+    {
+      "epsilon": 1e-14,
+      "allDenseFrameCasesAccepted": 149,
+      "allFactorFrameCasesAccepted": 153,
+      "selectedDenseAccepted": 51,
+      "selectedFactorAccepted": 51,
+      "anyFactorAccepted": 51,
+      "originalDirectAccepted": 51,
+      "nearestBinary64Accepted": 51,
+      "nearestBinary64Insufficient": 0
+    },
+    {
+      "epsilon": 1e-15,
+      "allDenseFrameCasesAccepted": 136,
+      "allFactorFrameCasesAccepted": 150,
+      "selectedDenseAccepted": 48,
+      "selectedFactorAccepted": 51,
+      "anyFactorAccepted": 51,
+      "originalDirectAccepted": 51,
+      "nearestBinary64Accepted": 51,
+      "nearestBinary64Insufficient": 0
+    },
+    {
+      "epsilon": 2e-16,
+      "allDenseFrameCasesAccepted": 12,
+      "allFactorFrameCasesAccepted": 51,
+      "selectedDenseAccepted": 7,
+      "selectedFactorAccepted": 20,
+      "anyFactorAccepted": 35,
+      "originalDirectAccepted": 51,
+      "nearestBinary64Accepted": 51,
+      "nearestBinary64Insufficient": 0
+    },
+    {
+      "epsilon": 1e-16,
+      "allDenseFrameCasesAccepted": 3,
+      "allFactorFrameCasesAccepted": 10,
+      "selectedDenseAccepted": 3,
+      "selectedFactorAccepted": 4,
+      "anyFactorAccepted": 9,
+      "originalDirectAccepted": 25,
+      "nearestBinary64Accepted": 51,
+      "nearestBinary64Insufficient": 0
+    },
+    {
+      "epsilon": 5e-17,
+      "allDenseFrameCasesAccepted": 0,
+      "allFactorFrameCasesAccepted": 5,
+      "selectedDenseAccepted": 0,
+      "selectedFactorAccepted": 2,
+      "anyFactorAccepted": 4,
+      "originalDirectAccepted": 12,
+      "nearestBinary64Accepted": 49,
+      "nearestBinary64Insufficient": 2
+    },
+    {
+      "epsilon": 1e-17,
+      "allDenseFrameCasesAccepted": 0,
+      "allFactorFrameCasesAccepted": 0,
+      "selectedDenseAccepted": 0,
+      "selectedFactorAccepted": 0,
+      "anyFactorAccepted": 0,
+      "originalDirectAccepted": 0,
+      "nearestBinary64Accepted": 9,
+      "nearestBinary64Insufficient": 42
+    },
+    {
+      "epsilon": 0,
+      "allDenseFrameCasesAccepted": 0,
+      "allFactorFrameCasesAccepted": 0,
+      "selectedDenseAccepted": 0,
+      "selectedFactorAccepted": 0,
+      "anyFactorAccepted": 0,
+      "originalDirectAccepted": 0,
+      "nearestBinary64Accepted": 0,
+      "nearestBinary64Insufficient": 51
+    }
+  ],
+  "witness": "(4/5,0,-3/5) passes tolerance 1e-16 but its closest binary64 vector fails 1e-17.",
+  "qualification": "Exact cross multiplication against the represented original spinor's rational direction. Componentwise absolute error; tolerance itself is represented binary64. No bounds on physical input or transcendentals. Nearest binary64 checked using integer quotient rounding, as in precision.js. Selected frame uses a heuristic norm cancellation score, never an acceptance proof."
+}
