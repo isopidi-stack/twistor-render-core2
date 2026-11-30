@@ -40,3 +40,6 @@ Proposed Morton ordering, nested 32/8/2 mm spatial addresses, local tangent-norm
 
 ## New consolidated reference
 Fresh suite 2747 compound assertions: 81 event/null/future propagation cases each; 484 chart transitions; boundary rank and recovery; relational inverses and forms; 72 higher lift recoveries and invalid lift rejection; extreme chains through 2^1000; dual pairing and finite observer closure; exact pose and local frames; capture and atlas serialized replays; 5x5 actual bounded synthetic render 25/25 admitted. Separate mixed-color finite optical midpoint diagnostic noncertifying. No all-history rerun, no Windows/Node-specific execution, no commercial qualification. The original historical sources and numerical evidence are still authoritative for their individual experiments.
+
+## Step 8 workstation report update
+See [STEP8_WORKSTATION.md](STEP8_WORKSTATION.md) and [STEP8_REPORTED.json](STEP8_REPORTED.json). The earlier Step8 'not yet executed' section is the historical pre-run position. Owner now reports a completed floating-frame/Morton experiment, 698,968 foreground anchors, 1,405,032 observations and 5.87% foreground Morton geometry payload reduction. Actual rational atlas replay and full storage accounting remain open. No new engine or capture execution by assistant.

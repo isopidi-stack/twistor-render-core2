@@ -1,0 +1,53 @@
+{
+  "evidence": "owner console report, transcribed; not independently executed",
+  "report": {
+    "canonical_foreground_shoe_nodes": 698968,
+    "boundary_straddling_canonical_nodes": 284,
+    "total_foreground_shoe_observations": 1405032,
+    "multiscale_spatial_hierarchy": {
+      "macro_32mm": {
+        "voxel_size_mm": 32,
+        "occupied_cells": 629,
+        "nodes_per_occupied_cell_mean": 1111.24,
+        "nodes_per_occupied_cell_median": 332,
+        "nodes_per_occupied_cell_max": 10747
+      },
+      "meso_8mm": {
+        "voxel_size_mm": 8,
+        "occupied_cells": 13375,
+        "nodes_per_occupied_cell_mean": 52.26,
+        "nodes_per_occupied_cell_median": 21,
+        "nodes_per_occupied_cell_max": 478
+      },
+      "micro_2mm": {
+        "voxel_size_mm": 2,
+        "occupied_cells": 190359,
+        "nodes_per_occupied_cell_mean": 3.67,
+        "nodes_per_occupied_cell_median": 2,
+        "nodes_per_occupied_cell_max": 23
+      }
+    },
+    "local_so3_fiber_bundles_meso_8mm": {
+      "total_meso_patches": 13375,
+      "patches_with_so3_svd_frame": 8818,
+      "max_frame_orthogonality_error_f64": 2.4424906541753444e-15,
+      "tangent_coord_median_abs_mm": 1.78,
+      "normal_fiber_height_median_abs_mm": 0.5,
+      "normal_fiber_height_p90_abs_mm": 2.1,
+      "fiber_rounding_residual_max_abs": 1,
+      "fiber_rounding_residual_zero_fraction": 0.940097,
+      "bitwise_exact_recovery_verified": true
+    },
+    "morton_fiber_information_accounting_bytes": {
+      "independent_7_frames_shoe_direct_xyz_zlib": 9335572,
+      "morton_ordered_canonical_anchors_zlib": 3039473,
+      "morton_delta_handle_index_map_zlib": 1938560,
+      "secondary_handle_exact_deltas_zlib": 3809372,
+      "total_morton_shared_world_exact_bytes": 8787405,
+      "net_savings_vs_independent_frames_bytes": 548167,
+      "net_reduction_percent": 5.87,
+      "local_fiber_coords_plus_residuals_bytes": 4270782
+    }
+  },
+  "conditional_local_substitution_bytes": 10018714
+}

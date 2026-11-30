@@ -10,3 +10,6 @@ Mission: native CP3/Gr(2,4) mathematical reference engine, truth before pixels. 
 6. Before commercial deployment: independent mathematical and software review, strict schemas, bounded resources, robust acquisition importers, complete uncertainty contracts, cross-language deterministic serialization, reproducible builds, independent optical oracle and full image qualification, license review. No marketing claim ahead of evidence.
 
 The historical pin is 1d18397311788a8b1b1c74191c9ef50ffa267ab9. Current checkpoint identity should be obtained from git rev-parse HEAD; do not guess it. Keep old files intact and record new work as separate commits.
+
+## Latest workstation continuation (2026-11-30)
+Read STEP8_WORKSTATION.md before continuing from item 5. Owner reports completed Morton/local SVD experiment, corrected count 698,968 including 284 boundary-straddling nodes, foreground payload 8,787,405 B vs 9,335,572 B. Do not confuse the Morton payload with exact rational atlas storage; old group audit, serialized rational replay and height ambiguity remain open. Workstation cloned the engine checkpoint successfully, but Windows selftest/demo not yet shown. Fix interactive PowerShell guard; do not overwrite pinned local checkout or private capture.

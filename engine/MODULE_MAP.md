@@ -23,3 +23,5 @@ The engine is one mathematical API, not an assertion that the complete earlier r
 | Step 8+ | Rational local rotation theorem, nested addressing, complete XYZ atlas decoder | Fit real patch frames, preserve full acquisition attrs, count payloads, holonomy, KAN, new views pending |
 
 Sources of proof and replay: ../research, ../paoha, ../docs/INVARIANTS.md, MATH.md, selftest.js, FINDINGS.md. Old publication caveats in ../docs/PUBLICATION_STATUS.md are still binding. No deletion of historical evidence, no claim that missing large archives are on GitHub.
+
+Latest owner Step8 workstation report (see STEP8_WORKSTATION.md): floating local frames and Morton anchor representation executed; exact rational atlas integration and complete replay remain open. No new core code.
