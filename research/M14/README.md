@@ -1,0 +1,32 @@
+# M14 — projective rendering and information preservation
+
+Exploratory successor to twistor-render-core2 M1–M13, 2026-11-30. Owner direction: mathematical fidelity, precision, preservation, native CP3 and adherence to explicitly established Penrose geometry take precedence over speed. No speed benchmarks or optimizations are claimed here. Formal Gate 9J.1 remains separate and untouched.
+
+## Model
+48 continuous anisotropic Gaussian emissivity functions on a z=0 initial section, using the same two radii, bounded spinor chart, transverse width and longitudinal length as M8. Unlike M8, all centers are on the initial plane and emission weights are deliberately asymmetric to make a camera orbit visible. No absorption/scattering in this test; it does not supersede M9–M13. Each source axis has a projective null twistor and its Gaussian center, precision matrix and RGB emission coefficient are retained separately. The optical ray start is a longitudinal scalar in the chosen spatial frame. A null twistor is not the entire optical state.
+
+Camera rays are encoded as Z=(i H(O) pi,pi), H the spatial Pauli Hermitian matrix; for spacetime events the convention here is omega=i(H(x)-t I) pi. Two charts cover the direction sphere. The projective path reconstructs spatial direction and perpendicular foot via antisymmetric incidence, adds the saved start, and evaluates the continuous Gaussian half-ray analytic integral. The Cartesian path constructs the pinhole direction directly and uses the same analytic integral. Independent SciPy quadrature checks the original spatial density integrand on four selected rays per frame. 80-digit mpmath recomputation checks two rays per frame using the stored binary64 projective coordinates and scene coefficients (same analytic formula). This does not establish exact representability, directed rounding, arbitrary projective transforms, general conformal radiance covariance or an entirely intrinsic CP3 volume algebra. The Euclidean Gaussian field is still evaluated in decoded coordinates. The tested SU(2) spatial rotation is a subgroup action, not general SU(2,2) qualification.
+
+## Three outputs
+- `twistor.gif`: eight frames of actual projective ray calculations.
+- `cartesian.gif`: same continuous field and analytic observation model, Cartesian camera path. All pre-GIF RGB samples match. The GIF bytes match.
+- `vtk.gif`: VTK 9.6.2 GPU additive volume ray caster (local headless EGL/Mesa), three channel passes. Source field is sampled on a 201^3 float32 grid over [-3,3]^3, spacing 0.03; per-source sampling truncated at eight coordinate standard deviations, linear interpolation, 0.015 sample distance, constant opacity transfer, 8-bit framebuffer readback divided by gain 8. Single constant-cube calibration gives 0.4117647 versus nominal 0.41, not a full calibration or rigorous comparison. This comparator differs in spatial support, numerical integration and output precision; discrepancies cannot be attributed solely to VTK, voxels, or twistor geometry. Not a comparison to all conventional renderers; a Cartesian analytical renderer can also preserve the continuous field and reproduce the observations. No raster triangle scene is needed by either volume approach. Initial rotationally symmetric test produced visually identical views, which the GIF encoder merged into one frame; weights were changed and all runs repeated, producing eight frames each. VTK initially warns about X server but succeeds through EGL.
+
+## Information contract
+`scene.npz` retains binary64 centers, precision matrices, emission weights, complex128 source twistors and axes. Each frame NPZ preserves complex128 camera twistors, binary64 start, camera origin/up, radiance, Cartesian reference radiance, and **all 48 individual unweighted line integrals per pixel**. The original continuous field parameters permit fresh observations at other rays, not merely recoloring a picture. No quantization or lossy compression of stored arrays; NPZ uses lossless ZIP compression. Reopening all eight files and regenerating the same observations and source integrals yields bitwise identity on this environment. This is reproducibility of the chosen numerical model, not infinite precision or recoverability of scene from RGB. Binary64 and transcendental function errors remain. The GIF is palette-limited and not the information carrier. A conventional renderer can retain a scene file and auxiliary data as well; comparison is about the specific model and representation, not an inherent inability of other engines.
+
+## Windows / local reproduction
+Extract the source-only ZIP to a new directory, outside any frozen Argon or certification worktree. Install Python 3.11–3.13 and dependencies in a new venv (tested here on Linux, not Windows). From PowerShell:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe render.py --size 160 --frames 8
+.\.venv\Scripts\python.exe vtk_compare.py
+.\.venv\Scripts\python.exe verify.py
+```
+
+Open `output/twistor.gif`, `output/cartesian.gif`, `output/vtk.gif`. The VTK pass needs a working OpenGL context/driver. If it fails, the two matched analytic GIFs are already produced. `verify.py` currently expects all three GIFs and will fail if VTK did not run; bitwise recomputation is a local reproducibility check, not a portable cross-platform bitwise contract. Larger orbit: `render.py --size 320 --frames 24 --out output_large` and run the other two scripts with `--out output_large`. Storage grows with pixels × frames × sources; the 160×160×8 case has 9,830,400 source line integrals (78,643,200 uncompressed bytes for these alone). Large run not performed. Scripts overwrite matching generated files in the chosen output folder; use a fresh folder for each run. No project imports, installation, Git changes or workstation actions were performed on the user's PC.
+
+## Next direction
+Use the saved full-resolution optical state to investigate a native projective observable formulation that avoids decoded Euclidean integration where the geometry permits it. Retain the M9–M13 differential/ordered optical research as independent modules. Expand the test to chart transitions, genuinely general admissible SU(2,2) transformations, geometry retrieval and independent high-precision checks. Do not silently infer physical radiance invariance under arbitrary conformal maps. The first product goal is a clean reusable geometry library with optional rendering backends and fidelity contracts.

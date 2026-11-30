@@ -1,0 +1,54 @@
+{
+  "reference": {
+    "seconds": 2.115624165000554,
+    "ray_solves": 1024,
+    "nodes": 89954
+  },
+  "results": {
+    "0.001": {
+      "tiles": 1045,
+      "zero_pixels": 272,
+      "shared_pixels": 0,
+      "individual_pixels": 752,
+      "ray_solves": 752,
+      "interval_nodes": 2408,
+      "seconds": 0.11853275100020255,
+      "max_bound": 0.0009946995177940337,
+      "max_error": 0.00048315086666261137,
+      "bound_violations_allowing_reference_1e-8": 0,
+      "independent_same_tol_seconds": 0.06713887399928353,
+      "independent_same_tol_nodes": 2680
+    },
+    "1e-05": {
+      "tiles": 1109,
+      "zero_pixels": 224,
+      "shared_pixels": 0,
+      "individual_pixels": 800,
+      "ray_solves": 800,
+      "interval_nodes": 4094,
+      "seconds": 0.15930488200046966,
+      "max_bound": 9.99175973146836e-06,
+      "max_error": 4.972369489351014e-06,
+      "bound_violations_allowing_reference_1e-8": 0,
+      "independent_same_tol_seconds": 0.10306599999967148,
+      "independent_same_tol_nodes": 4318
+    },
+    "1e-06": {
+      "tiles": 1121,
+      "zero_pixels": 212,
+      "shared_pixels": 0,
+      "individual_pixels": 812,
+      "ray_solves": 812,
+      "interval_nodes": 5748,
+      "seconds": 0.20366650599953573,
+      "max_bound": 9.984035608952478e-07,
+      "max_error": 4.876328705216378e-07,
+      "bound_violations_allowing_reference_1e-8": 0,
+      "independent_same_tol_seconds": 0.1411817100006374,
+      "independent_same_tol_nodes": 5960
+    }
+  },
+  "ray_decode_max": 6.002143226879753e-16,
+  "scene": "M10 unchanged; 32x32 new camera grid",
+  "longitudinal_slabs": 80
+}

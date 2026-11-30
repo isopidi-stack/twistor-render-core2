@@ -1,0 +1,18 @@
+{
+  "sources": 48,
+  "pixels": 50176,
+  "quadrature_pixels": 95,
+  "analytic_median_seconds": 0.24875452399919595,
+  "quadrature_seconds": 3.438775326000723,
+  "quadrature_max_abs_error": 4.440892098500626e-16,
+  "quadrature_max_estimated_error": 4.4539594711129157e-13,
+  "cartesian_max_abs_error": 6.869504964868156e-16,
+  "rgb_different": 0,
+  "direction_error": 6.245004513516506e-16,
+  "foot_error": 3.4416913763379853e-15,
+  "origin_error": 3.552713678800501e-15,
+  "rescale_direction_error": 6.661338147750939e-16,
+  "rescale_foot_error": 2.886579864025407e-15,
+  "null_incidence_residual": 1.7763568394002505e-15,
+  "max_observation": 0.07001425268178478
+}

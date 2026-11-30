@@ -1,0 +1,57 @@
+{
+  "pixels": 1024,
+  "oracle_rays": 20,
+  "adaptive": {
+    "0.0001": {
+      "seconds": 0.06459865299984813,
+      "new_nodes": 2612,
+      "leaves": 2330,
+      "max_leaves": 13,
+      "max_bound": 9.854644225434498e-05,
+      "oracle_max_error": 1.6623254644368424e-05
+    },
+    "1e-06": {
+      "seconds": 0.07389924800008885,
+      "new_nodes": 2554,
+      "leaves": 3607,
+      "max_leaves": 53,
+      "max_bound": 9.953500817926366e-07,
+      "oracle_max_error": 2.1144012186946615e-07
+    },
+    "1e-05": {
+      "seconds": 0.008195486999284185,
+      "new_nodes": 0,
+      "leaves": 2765,
+      "max_leaves": 17,
+      "max_bound": 9.983253589074983e-06,
+      "oracle_max_error": 3.2774990508799284e-06
+    }
+  },
+  "unweighted": {
+    "seconds": 0.14983265499995468,
+    "leaves": 3952
+  },
+  "uniform": {
+    "64": {
+      "seconds": 0.057492910000291886,
+      "intervals": 65536,
+      "oracle_max_error": 1.081980252307102e-05,
+      "adaptive_max_difference": 0.00042969841314499657
+    },
+    "256": {
+      "seconds": 0.20740223900065757,
+      "intervals": 262144,
+      "oracle_max_error": 1.8640962798355254e-07,
+      "adaptive_max_difference": 1.04665737155063e-06
+    },
+    "1024": {
+      "seconds": 0.7701764500006902,
+      "intervals": 1048576,
+      "oracle_max_error": 8.688808908474677e-09,
+      "adaptive_max_difference": 4.870825923944822e-07
+    }
+  },
+  "max_full_difference": 4.870825923944822e-07,
+  "max_optical_depth": 1.8140856748933625,
+  "total_cached_nodes": 6190
+}

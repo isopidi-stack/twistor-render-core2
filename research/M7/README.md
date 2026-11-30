@@ -1,0 +1,11 @@
+# M7 — Covariant local frames and reusable observer kernels
+
+Exploratory successor to M6; no production or certification changes. Uses M6's deterministic two-bundle scene (6144 sources, 80x80 detector, seven sections). Finite transverse Robinson map u_s=u(1-is/sqrt(1-|u|²)); no geometry truncation. This is a restricted Gaussian detector model, not full volumetric radiance or a new native CP3 implementation.
+
+## Mechanism
+For a rectangular detector with orthonormal axes and isotropic Gaussian kernel, exp(-|p-v|²/(2 sigma²)) factors into one Gaussian per axis. With source weights w, image = (Ky*w) @ Kx.T. This exact algebraic identity is equally available to Cartesian renderers; it is not a twistor-specific speedup. The source-pixel contraction remains O(N*nx*ny), while exponential evaluations fall to O(N*(nx+ny)). Joint rigid coordinate transformations preserve distances, but physically moving the observer does not preserve its signal. Floating-point roundoff remains.
+
+An extended 104x104 detector atlas supports exact grid-aligned 80x80 translated crops on a fixed section, with unchanged orientation, spacing, source geometry, weights and kernel. Off-grid translations require new evaluation; no interpolation claim. Atlas memory excludes temporary arrays. The crop test copies arrays, and timings exclude presentation and device transfers. All timing comparisons are local single-thread NumPy, median of three warmed runs (crop median of 20). Scaling uses independently sampled distinct points, not repeated copies. No comparison to optimized fast Gauss transforms, GPU implementations, or other production renderers. No claim that observer recentering itself lowers total complexity. M6 angular reactivation remains valid; no general harmonic transport integration or original volumetric filament reconstruction in M7.
+
+## Reproduce
+Run python experiment.py with numpy and Pillow. Results in results.json; both PNG exports use the same exposure and quantization. Assertions test section agreement, atlas crops, off-grid counterexample and fallback, rigid coordinate covariance and scaling comparisons. No directed-rounding certification. The original engine and GitHub are unchanged.

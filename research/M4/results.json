@@ -1,0 +1,150 @@
+{
+  "exact_checks": 1125,
+  "rotation_error": 1.1188630228279524e-16,
+  "N": 4096,
+  "pixels": 9216,
+  "K": 18,
+  "build_seconds": 0.28030272150044766,
+  "stored_complex_values": 13718,
+  "moment_bytes": 219488,
+  "off_axis": [
+    {
+      "center": 0.0,
+      "radius": 0.125,
+      "error": 0.0009881576697424149
+    },
+    {
+      "center": 0.0,
+      "radius": 0.0625,
+      "error": 0.00012242910851496764
+    },
+    {
+      "center": 0.0,
+      "radius": 0.03125,
+      "error": 1.5269974036127158e-05
+    },
+    {
+      "center": 0.0,
+      "radius": 0.015625,
+      "error": 1.907697949849396e-06
+    },
+    {
+      "center": 0.3,
+      "radius": 0.125,
+      "error": 0.011032329270231567
+    },
+    {
+      "center": 0.3,
+      "radius": 0.0625,
+      "error": 0.002472234678308316
+    },
+    {
+      "center": 0.3,
+      "radius": 0.03125,
+      "error": 0.0005861281799482976
+    },
+    {
+      "center": 0.3,
+      "radius": 0.015625,
+      "error": 0.00014274216973148013
+    },
+    {
+      "center": 0.65,
+      "radius": 0.125,
+      "error": 0.08617626977695791
+    },
+    {
+      "center": 0.65,
+      "radius": 0.0625,
+      "error": 0.017680562210187323
+    },
+    {
+      "center": 0.65,
+      "radius": 0.03125,
+      "error": 0.0040606637829601056
+    },
+    {
+      "center": 0.65,
+      "radius": 0.015625,
+      "error": 0.0009756688362922983
+    }
+  ],
+  "orders": [
+    {
+      "order": 1,
+      "max_geometry_error": 0.008197331429862372,
+      "analytic_bound": 0.016666666666666666,
+      "detector_error": 0.001342468432498578
+    },
+    {
+      "order": 3,
+      "max_geometry_error": 0.0003862686656209431,
+      "analytic_bound": 0.0010416666666666667,
+      "detector_error": 4.729094798250344e-05
+    },
+    {
+      "order": 5,
+      "max_geometry_error": 2.0170005278932505e-05,
+      "analytic_bound": 6.510416666666667e-05,
+      "detector_error": 1.9693652986707555e-06
+    },
+    {
+      "order": 7,
+      "max_geometry_error": 1.1047053248801782e-06,
+      "analytic_bound": 4.069010416666667e-06,
+      "detector_error": 8.993542155444345e-08
+    },
+    {
+      "order": 9,
+      "max_geometry_error": 6.219961045407465e-08,
+      "analytic_bound": 2.5431315104166666e-07,
+      "detector_error": 4.347268711679675e-09
+    }
+  ],
+  "frames": [
+    {
+      "s": 0.0,
+      "direct_seconds": 0.12783473699983006,
+      "collective_seconds": 0.04742209400046704,
+      "rebuild_collective_seconds": 0.047282635000556184,
+      "transport_seconds": 0.001561570999911055,
+      "rebuild_seconds": 0.0016502739999850746,
+      "max_error": 1.6499424049243316e-10,
+      "analytic_gaussian_tail": 4.178087914873731e-09,
+      "moment_error": 7.216449660063518e-16
+    },
+    {
+      "s": 0.5,
+      "direct_seconds": 0.12404408800011879,
+      "collective_seconds": 0.04755153000041901,
+      "rebuild_collective_seconds": 0.04740740399938659,
+      "transport_seconds": 0.0014755920001334744,
+      "rebuild_seconds": 0.0016950409999481053,
+      "max_error": 4.4216562355980926e-10,
+      "analytic_gaussian_tail": 1.2178199886051621e-08,
+      "moment_error": 7.216449660063518e-16
+    },
+    {
+      "s": 1.0,
+      "direct_seconds": 0.1261009420004484,
+      "collective_seconds": 0.04716633199950593,
+      "rebuild_collective_seconds": 0.04737783900054637,
+      "transport_seconds": 0.0014773249995414517,
+      "rebuild_seconds": 0.0016513360005774302,
+      "max_error": 4.230640074376346e-09,
+      "analytic_gaussian_tail": 1.540572225645961e-07,
+      "moment_error": 7.216449660063518e-16
+    },
+    {
+      "s": 1.5,
+      "direct_seconds": 0.12873225800012733,
+      "collective_seconds": 0.047043908999512496,
+      "rebuild_collective_seconds": 0.046866603000125906,
+      "transport_seconds": 0.001517654999588558,
+      "rebuild_seconds": 0.001639677999264677,
+      "max_error": 6.771549115880404e-08,
+      "analytic_gaussian_tail": 3.313059160896755e-06,
+      "moment_error": 7.216449660063518e-16
+    }
+  ]
+}

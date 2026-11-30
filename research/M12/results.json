@@ -1,0 +1,40 @@
+{
+  "scene": {
+    "0.001": {
+      "seconds": 0.24129819400059205,
+      "solves": 738,
+      "zero": 286,
+      "interpolated": 0,
+      "tiles": 1543,
+      "max_error": 0.00012466230747786022,
+      "violations": 0
+    },
+    "1e-05": {
+      "seconds": 0.2966954749999786,
+      "solves": 768,
+      "zero": 256,
+      "interpolated": 0,
+      "tiles": 1613,
+      "max_error": 1.2468715577763564e-06,
+      "violations": 0
+    }
+  },
+  "reference_seconds": 11.764161017999868,
+  "positive_control": [
+    {
+      "samples": 33,
+      "error": 0.00016964415715980952,
+      "bound": 0.0005810546875
+    },
+    {
+      "samples": 65,
+      "error": 4.242738548165814e-05,
+      "bound": 0.000145263671875
+    },
+    {
+      "samples": 129,
+      "error": 1.0607866608114414e-05,
+      "bound": 3.631591796875e-05
+    }
+  ]
+}
