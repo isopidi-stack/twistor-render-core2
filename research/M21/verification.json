@@ -1,0 +1,151 @@
+{
+  "gridBits": 256,
+  "piOverlap": true,
+  "functionChecks": [
+    {
+      "x": 0,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 0
+    },
+    {
+      "x": 0.125,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 1.554510339917e-75
+    },
+    {
+      "x": 1,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 2.392218689761161e-75
+    },
+    {
+      "x": 2,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 5.544420212370633e-75
+    },
+    {
+      "x": 5,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 6.218464487537293e-67
+    },
+    {
+      "x": 6,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 3.7232522320928707e-62
+    },
+    {
+      "x": 8,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 8.767959287092947e-32
+    },
+    {
+      "x": 12,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 4.709128927300443e-67
+    },
+    {
+      "x": 20,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 8.636168555094445e-78
+    },
+    {
+      "x": 100,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 8.636168555094445e-78
+    },
+    {
+      "x": 200,
+      "expOverlap": true,
+      "erfOverlap": true,
+      "erfcOverlap": true,
+      "independentErfcWidth": 8.636168555094445e-78
+    }
+  ],
+  "fullDepth": [
+    {
+      "camera": 0,
+      "transmittance": [
+        "16497034650672843579196818231110224208118581340057251364929569384842585164024",
+        "16497034650672843579196818231110224208118581340057251364929569384842585164816"
+      ],
+      "transmittanceWidth": 6.8398454956348e-75,
+      "insideOriginal": true,
+      "overlapsOriginal": true,
+      "historicalRK4Difference": -3.0253577421035516e-15
+    },
+    {
+      "camera": 1,
+      "transmittance": [
+        "9451150434931222384861026849394792851918228744137589811158906710117739856110",
+        "9451150434931222384861026849394792851918228744137589811158906710117739911586"
+      ],
+      "transmittanceWidth": 4.791000867624194e-73,
+      "insideOriginal": true,
+      "overlapsOriginal": true,
+      "historicalRK4Difference": -5.689893001203927e-16
+    },
+    {
+      "camera": 2,
+      "transmittance": [
+        "17700631023961377306645433616805303862640363192294915969859546924586700427445",
+        "17700631023961377306645433616805303862640363192294915969859546924586700427673"
+      ],
+      "transmittanceWidth": 1.9690464305615334e-75,
+      "insideOriginal": true,
+      "overlapsOriginal": true,
+      "historicalRK4Difference": -2.6367796834847468e-15
+    }
+  ],
+  "replay": [
+    {
+      "camera": 0,
+      "intervals": 256,
+      "emissionReplayContained": true,
+      "mixtureReplayContained": true,
+      "globalTransmittanceOverlap": true,
+      "independentTotalDepthOverlap": true
+    },
+    {
+      "camera": 1,
+      "intervals": 256,
+      "emissionReplayContained": true,
+      "mixtureReplayContained": true,
+      "globalTransmittanceOverlap": true,
+      "independentTotalDepthOverlap": true
+    },
+    {
+      "camera": 2,
+      "intervals": 256,
+      "emissionReplayContained": true,
+      "mixtureReplayContained": true,
+      "globalTransmittanceOverlap": true,
+      "independentTotalDepthOverlap": true
+    }
+  ],
+  "checks": {
+    "depthIntervals": 36864,
+    "operatorIntervals": 6144,
+    "groupColors": 48,
+    "emissionEnclosureOverlap": 2304
+  },
+  "qualification": "Separate 256-bit fixed-point algorithm: atan(1/2)+atan(1/3), positive exp series + reciprocal, positive erf series with geometric tail and Mills bounds; complete Gaussian depth via C=delta^TQdelta-B²/A, no interval subdivision. Replay uses archived 192-bit interval endpoints lifted exactly; not independent external audit. RK4 discrepancies remain noncertifying."
+}

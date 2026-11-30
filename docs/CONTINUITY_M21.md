@@ -1,0 +1,9 @@
+# M21 continuity — bounded optical histories
+
+Read CONTINUITY.md, INVARIANTS.md, CONTINUITY_M17_M19.md and CONTINUITY_M20.md first. Exploratory only; separate from formal Gate 9J.1.
+
+M21 extends rational precision admission to selected continuous Gaussian optical histories. Integer fixed-point endpoints at 2^-192 with explicit outward rounding and transcendental remainder bounds; independent-formula 2^-256 cross-check. Retain positive tiny contributions as intervals, not false exact zero. Three M19 camera rays, 48 components, two constant source-color groups, finite [0,10] with zero incident background. Exact represented source and ray data preserved; no physical input or infinite domain qualification.
+
+Continuous mixture must not be confused with arithmetic-only accuracy of the constant-mixture approximation. In optical depth x, with group depths a,b, E=S_A(1-T)+(S_C-S_A)E_C and exp(-b)(1-exp(-a))<=E_C<=1-exp(-a). Compose bounded ordered optical operators (Tf Tb,Ef+Tf Eb). Exact candidate admission by both endpoint distances; no silent acceptance. At 256 cells all three rays pass 1e-6, at 1024 all pass 2e-7; one passes 1e-10. All T pass 1e-15 but complete RGB histories do not. Historical RK4 emission is compatible; historical T disagrees by up to 3.03e-15; independent full-domain T bounds lie inside original T bounds. Preserve the negative result. All 288 admission statuses independently replayed, 36,864 component depth intervals retained, no new images or full-frame proof.
+
+See research/M21/README.md and raw sources/results. Next M22: persistent adaptive error-enclosed optical histories, sharper continuous mixture bounds, precision escalation, exact synthetic controls and full-frame experimental extension. Maintain original geometry and structured transformations. No speed targets, no certification claim, no original Argon changes.

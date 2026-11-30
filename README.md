@@ -1,12 +1,14 @@
 # Twistor Render Core 2 — Argon successor
 
-**Ad veritatem.** Exploratory research through M20 (2026-11-30).
+**Ad veritatem.** Exploratory research through M21 (2026-11-30).
 
 The native mathematical core is projective twistor geometry, not triangle tessellation or a raster Z-buffer. Preserve geometric information and mathematical correctness before performance. The application layer may build on this core; it must not dictate its mathematics.
 
 - [Research continuity and next experiment](docs/CONTINUITY.md)
 - [M17–M19 continuity](docs/CONTINUITY_M17_M19.md)
 - [M20 precision continuity](docs/CONTINUITY_M20.md)
+- [M21 optical enclosure laboratory](research/M21/README.md)
+- [M21 continuity](docs/CONTINUITY_M21.md)
 - [M20 precision laboratory](research/M20/README.md)
 - [M19 relational renderer](research/M19/README.md)
 - [Mathematical invariants](docs/INVARIANTS.md)
@@ -24,4 +26,4 @@ The branch includes a verified text-source checkpoint, not the complete binary a
 
 ## Running the latest experiment
 
-For M20, see research/M20/README.md and the four Node.js entrypoints. For the historical M16-B experiment, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.
+For M21, see research/M21/README.md for the three Node.js entrypoints and archived interval evidence. For M20, see research/M20/README.md and the four Node.js entrypoints. For the historical M16-B experiment, install requirements.txt into an isolated Python environment and run experiment.py then precision.py. These are research experiments, not a production API. Windows and the proposed 1024×1024×120 workload have not been qualified. Results depend on numerical backend and represented inputs. Preserve the archived original output separately before rerunning.

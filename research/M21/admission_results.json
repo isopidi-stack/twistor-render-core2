@@ -1,0 +1,150 @@
+{
+  "checked": 288,
+  "counts": [
+    {
+      "N": 64,
+      "epsilon": 0.0001,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 0.000001,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 2e-7,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 1e-7,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 1e-8,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 1e-10,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 1e-15,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 64,
+      "epsilon": 1e-17,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 2
+    },
+    {
+      "N": 256,
+      "epsilon": 0.0001,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 0.000001,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 2e-7,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 1e-7,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 1e-8,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 1e-10,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 1e-15,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 256,
+      "epsilon": 1e-17,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 2
+    },
+    {
+      "N": 1024,
+      "epsilon": 0.0001,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 0.000001,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 2e-7,
+      "fullRaysAccepted": 3,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 1e-7,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 1e-8,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 1e-10,
+      "fullRaysAccepted": 1,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 1e-15,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 3
+    },
+    {
+      "N": 1024,
+      "epsilon": 1e-17,
+      "fullRaysAccepted": 0,
+      "transmittancesAccepted": 2
+    }
+  ],
+  "qualification": "Exact cross-multiplication of original represented binary64 candidate and tolerance with archived integer endpoints. Additional tolerances use same archived candidates, not new physical evaluations."
+}
