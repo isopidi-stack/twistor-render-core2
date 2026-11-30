@@ -1,0 +1,147 @@
+{
+  "synthetic": {
+    "points": 50000,
+    "originalBytes": 750179,
+    "canonicalBytes": 750179,
+    "rawRecordBytes": 750000,
+    "plainLZ": 750184,
+    "shuffledLZ": 746928,
+    "modes": [
+      {
+        "ordered": false,
+        "bytes": 781678,
+        "budget": {
+          "metadata": 7554,
+          "permutation": 5,
+          "chords": 20520,
+          "geometry": 601644,
+          "rgb": 151955,
+          "total": 781678
+        },
+        "modes": {
+          "geometry": [
+            369,
+            22,
+            0
+          ],
+          "rgb": [
+            391,
+            0,
+            0
+          ]
+        },
+        "exact": true,
+        "loops": 391,
+        "bridges": 390,
+        "corruptionRejected": true
+      },
+      {
+        "ordered": true,
+        "bytes": 742918,
+        "budget": {
+          "metadata": 7558,
+          "permutation": 100005,
+          "chords": 18294,
+          "geometry": 473619,
+          "rgb": 143442,
+          "total": 742918
+        },
+        "modes": {
+          "geometry": [
+            348,
+            43,
+            0
+          ],
+          "rgb": [
+            194,
+            193,
+            4
+          ]
+        },
+        "exact": true,
+        "loops": 391,
+        "bridges": 390,
+        "corruptionRejected": true
+      }
+    ]
+  },
+  "tests": {
+    "binaryEdgeCases": 3,
+    "asciiCases": 2,
+    "unsupportedTrailingBytesRejected": true
+  },
+  "sensorFidelityIllustrative": {
+    "assumedUnits": "meters for synthetic scene only",
+    "step": 0.0001,
+    "maximumComponentDisplacement": 0.000050008296966552734,
+    "maximumEuclideanDisplacement": 0.00008565627115336564,
+    "benchmark": {
+      "points": 50000,
+      "originalBytes": 750179,
+      "canonicalBytes": 750179,
+      "rawRecordBytes": 750000,
+      "plainLZ": 741735,
+      "shuffledLZ": 746911,
+      "modes": [
+        {
+          "ordered": false,
+          "bytes": 781568,
+          "budget": {
+            "metadata": 7554,
+            "permutation": 5,
+            "chords": 20407,
+            "geometry": 601647,
+            "rgb": 151955,
+            "total": 781568
+          },
+          "modes": {
+            "geometry": [
+              368,
+              23,
+              0
+            ],
+            "rgb": [
+              391,
+              0,
+              0
+            ]
+          },
+          "exact": true,
+          "loops": 391,
+          "bridges": 390,
+          "corruptionRejected": true
+        },
+        {
+          "ordered": true,
+          "bytes": 742313,
+          "budget": {
+            "metadata": 7558,
+            "permutation": 100005,
+            "chords": 17601,
+            "geometry": 473664,
+            "rgb": 143485,
+            "total": 742313
+          },
+          "modes": {
+            "geometry": [
+              354,
+              37,
+              0
+            ],
+            "rgb": [
+              198,
+              188,
+              5
+            ]
+          },
+          "exact": true,
+          "loops": 391,
+          "bridges": 390,
+          "corruptionRejected": true
+        }
+      ]
+    },
+    "qualification": "Lossless relative to quantized float32 output only, not original; original must be retained separately for exact recovery. No physical sensor calibration."
+  },
+  "qualification": "Compact exact dyadic chord format and fixed-width shuffled permutation when cheaper. Custom LZ codec; Node zlib comparisons supplied but not run. Predictors are constant/previous/linear, not spline/KAN. Restricted canonical PLY; no phone scan."
+}

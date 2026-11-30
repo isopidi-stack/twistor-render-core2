@@ -1,0 +1,74 @@
+{
+  "synthetic": {
+    "points": 50000,
+    "originalBytes": 750179,
+    "canonicalBytes": 750179,
+    "rawRecordBytes": 750000,
+    "plainLZ": 750184,
+    "shuffledLZ": 746928,
+    "modes": [
+      {
+        "ordered": false,
+        "bytes": 879998,
+        "budget": {
+          "metadata": 7542,
+          "permutation": 5,
+          "chords": 118852,
+          "geometry": 601644,
+          "rgb": 151955,
+          "total": 879998
+        },
+        "modes": {
+          "geometry": [
+            369,
+            22,
+            0
+          ],
+          "rgb": [
+            391,
+            0,
+            0
+          ]
+        },
+        "exact": true,
+        "loops": 391,
+        "bridges": 390,
+        "corruptionRejected": true
+      },
+      {
+        "ordered": true,
+        "bytes": 873116,
+        "budget": {
+          "metadata": 7546,
+          "permutation": 134841,
+          "chords": 113668,
+          "geometry": 473619,
+          "rgb": 143442,
+          "total": 873116
+        },
+        "modes": {
+          "geometry": [
+            348,
+            43,
+            0
+          ],
+          "rgb": [
+            194,
+            193,
+            4
+          ]
+        },
+        "exact": true,
+        "loops": 391,
+        "bridges": 390,
+        "corruptionRejected": true
+      }
+    ]
+  },
+  "tests": {
+    "binaryEdgeCases": 3,
+    "asciiCases": 2,
+    "unsupportedTrailingBytesRejected": true
+  },
+  "qualification": "Synthetic noisy surface, custom LZ token codec (not zlib/Draco). Restricted canonical binary or ASCII float32 XYZ + uint8 RGB only. Exact binary bytes including order, ASCII canonicalization. Patch-wise independently selected constant/previous/linear predictors, XOR float words and modular RGB. Span chord verified by exact sum in units 2^-149; bridges checked against anchors; derived from same input, not independent curvature or sensor observations. CRC32 is noncryptographic. No spline/KAN training, sensor fidelity mode or real phone test."
+}
