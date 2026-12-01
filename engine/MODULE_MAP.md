@@ -43,3 +43,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step15 Windows / Step16 continuation (2026-12-01)
 [Step15 reproduction and Step16 design](STEP15_STEP16_WORKSTATION.md): both uploaded Step15 reports exactly match published parsed numerical records; 4617 controls reported passed. [Step16](../research/STEP16/README.md) training-only integer planar disks, matched sphere baseline, exact rational narrowphase, approximate broadphase. 1024 translated algebra controls passed, Python actual controls and capture run pending. No core changes, no physical uncertainty claims, private data retained.
+
+## Step16 results / Step17 continuation (2026-12-01)
+[Step16–17](STEP16_STEP17_WORKSTATION.md): 1280040 planar disks, common 7544 matched rays: median 2.76780 -> 2.56077mm, P90 9.30845 -> 9.99697mm, PSNR -0.24911dB; mixed result. Step12 baseline reported digest and metrics parity, binary rehash unavailable. [Step17](../research/STEP17/README.md) isolates empirical normal residual band vs zero width on same tangent square and preserves exact enumerated interval histories. 34610 translated membership/endpoint checks passed; actual Python execution pending. No core changes, no private data publication.

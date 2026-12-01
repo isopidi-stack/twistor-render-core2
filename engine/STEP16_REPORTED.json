@@ -1,0 +1,217 @@
+{
+  "source_commit": "d26b6eeef52d14e23cdf1818b8ad6ebcc66871b7",
+  "evidence": "Owner terminal and uploaded report transcription; no independent binary rehash",
+  "report": {
+    "scope": "Training-only planar disk diagnostic, exact rational represented narrowphase, approximate angular broadphase, binary64 fitting gates and RGB. No certified physical support, visibility or blind validation.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "r3d": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+      "evidence": "9e09856e1f3962e626b42c37fc6db4e5eeff10e8f41c4e49d9723a79710f42bc"
+    },
+    "target": 180,
+    "training_frames": [
+      0,
+      60,
+      120,
+      240,
+      300,
+      329
+    ],
+    "queries": 19200,
+    "stride": 4,
+    "radius_mm": 2,
+    "fit_neighbor_radius_mm": 8,
+    "fit_plane_max_local_residual_mm": 0.5,
+    "front_layer_mm": 2,
+    "rgb_range_gate": 0.1,
+    "cap": 4096,
+    "source_counts": [
+      {
+        "frame": 0,
+        "no_conflict": 246503,
+        "planar_disks": 181039
+      },
+      {
+        "frame": 60,
+        "no_conflict": 221976,
+        "planar_disks": 158652
+      },
+      {
+        "frame": 120,
+        "no_conflict": 230184,
+        "planar_disks": 192632
+      },
+      {
+        "frame": 240,
+        "no_conflict": 262871,
+        "planar_disks": 247605
+      },
+      {
+        "frame": 300,
+        "no_conflict": 263681,
+        "planar_disks": 245909
+      },
+      {
+        "frame": 329,
+        "no_conflict": 271465,
+        "planar_disks": 254203
+      }
+    ],
+    "patches_sha256": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36",
+    "predictions_sha256": {
+      "no_conflict_ball": "9a59bb863ea7c603222ec526b1de66840afcd9be86ce8c8ac49346223a73d59c",
+      "matched_ball": "9c5eead19dbbc88473fed6fff1c38578a700296c812bd95d36d63d0b39d86d16",
+      "matched_disk": "2bde77f5d0aa3ccb9fddf5e630f4e1b28f26b000edb82d6a36a91f218feec17e"
+    },
+    "step12_no_conflict_reported_archive_hash_match": true,
+    "common_all_three": 7142,
+    "common_matched_pair": 7544,
+    "disk_multiple_isolated_hits": 18832,
+    "disk_coplanar_queries": 0,
+    "variants": {
+      "no_conflict_ball": {
+        "own": {
+          "valid": 12456,
+          "admitted": 8384,
+          "coverage": 0.6730892742453436,
+          "state_counts_full_grid": {
+            "0": 98,
+            "1": 5695,
+            "2": 7995,
+            "3": 5412,
+            "4": 0
+          },
+          "median_depth_mm": 2.9762928264910338,
+          "p90_depth_mm": 10.078314252890523,
+          "rgb_mae": 0.09410553486740256,
+          "rgb_psnr_db": 18.245257111524353
+        },
+        "common_all": {
+          "valid": 7142,
+          "admitted": 7142,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 98,
+            "1": 5695,
+            "2": 7995,
+            "3": 5412,
+            "4": 0
+          },
+          "median_depth_mm": 2.9722534143121484,
+          "p90_depth_mm": 10.182793810565544,
+          "rgb_mae": 0.09183003787211191,
+          "rgb_psnr_db": 18.375406173184796
+        }
+      },
+      "matched_ball": {
+        "own": {
+          "valid": 12456,
+          "admitted": 8384,
+          "coverage": 0.6730892742453436,
+          "state_counts_full_grid": {
+            "0": 270,
+            "1": 5617,
+            "2": 7876,
+            "3": 5437,
+            "4": 0
+          },
+          "median_depth_mm": 2.736475424709117,
+          "p90_depth_mm": 9.095647106308663,
+          "rgb_mae": 0.09431526956915828,
+          "rgb_psnr_db": 17.872104031833665
+        },
+        "common_all": {
+          "valid": 7142,
+          "admitted": 7142,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 270,
+            "1": 5617,
+            "2": 7876,
+            "3": 5437,
+            "4": 0
+          },
+          "median_depth_mm": 2.768482115511145,
+          "p90_depth_mm": 9.301225383418103,
+          "rgb_mae": 0.0919591936771847,
+          "rgb_psnr_db": 17.974200625174966
+        },
+        "common_matched_pair": {
+          "valid": 7544,
+          "admitted": 7544,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 270,
+            "1": 5617,
+            "2": 7876,
+            "3": 5437,
+            "4": 0
+          },
+          "median_depth_mm": 2.767802290007504,
+          "p90_depth_mm": 9.308451001414674,
+          "rgb_mae": 0.09267844798655639,
+          "rgb_psnr_db": 17.912308468539337
+        }
+      },
+      "matched_disk": {
+        "own": {
+          "valid": 12456,
+          "admitted": 8004,
+          "coverage": 0.6425818882466281,
+          "state_counts_full_grid": {
+            "0": 304,
+            "1": 5935,
+            "2": 7744,
+            "3": 5217,
+            "4": 0
+          },
+          "median_depth_mm": 2.557333663708028,
+          "p90_depth_mm": 9.78130561239896,
+          "rgb_mae": 0.09369482797410868,
+          "rgb_psnr_db": 17.724730186848884
+        },
+        "common_all": {
+          "valid": 7142,
+          "admitted": 7142,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 304,
+            "1": 5935,
+            "2": 7744,
+            "3": 5217,
+            "4": 0
+          },
+          "median_depth_mm": 2.584240776782598,
+          "p90_depth_mm": 10.078300976035715,
+          "rgb_mae": 0.0931651645171194,
+          "rgb_psnr_db": 17.71755405317142
+        },
+        "common_matched_pair": {
+          "valid": 7544,
+          "admitted": 7544,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 304,
+            "1": 5935,
+            "2": 7744,
+            "3": 5217,
+            "4": 0
+          },
+          "median_depth_mm": 2.5607686068780944,
+          "p90_depth_mm": 9.996970041839067,
+          "rgb_mae": 0.09384686518165963,
+          "rgb_psnr_db": 17.663202932739807
+        }
+      }
+    }
+  },
+  "derived": {
+    "no_conflict_centers": 1496680,
+    "plane_centers": 1280040,
+    "plane_fraction": 0.8552529598845444,
+    "matched_pair_median_relative_reduction": 0.07480074854943786,
+    "matched_pair_p90_relative_increase": 0.07396709079950603,
+    "matched_pair_psnr_delta_db": -0.24910553579952932,
+    "step12_reported_digest_and_own_metrics_parity": true
+  }
+}

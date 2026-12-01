@@ -1,0 +1,9 @@
+{
+  "cases": 512,
+  "membership_and_endpoint_checks": 34610,
+  "band_hits": 224,
+  "band_misses": 288,
+  "zero_hits": 185,
+  "disagreements": 0,
+  "scope": "separate JS translation and rational point-membership checks; not Python execution"
+}
