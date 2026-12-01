@@ -61,3 +61,6 @@ Read [STEP12_WORKSTATION.md](STEP12_WORKSTATION.md). On 6618 common admitted cro
 
 ## Step14–15 update (2026-12-01)
 Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Windows passed 200 controls, all 12713 vertical and 56 oblique; private ASCII export SHA256 independently matched, published replay and separate direct rational evaluator reproduced all heights. [Step15](../research/STEP15/README.md) exact model-band preimage: 4617 synthetic controls and real in-sample 12713 vertical +168 wide oblique controls passed; 24 oblique sets disconnected. Unrounded model height p90 .24709mm, max 2.90693mm; exact representation not physical accuracy. Physical bounds/held-out graph fitting remain open. Core unchanged, private data not published.
+
+## Step15 Windows / Step16 continuation (2026-12-01)
+[Step15 reproduction and Step16 design](STEP15_STEP16_WORKSTATION.md): both uploaded Step15 reports exactly match published parsed numerical records; 4617 controls reported passed. [Step16](../research/STEP16/README.md) training-only integer planar disks, matched sphere baseline, exact rational narrowphase, approximate broadphase. 1024 translated algebra controls passed, Python actual controls and capture run pending. No core changes, no physical uncertainty claims, private data retained.

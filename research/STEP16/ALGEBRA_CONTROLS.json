@@ -1,0 +1,10 @@
+{
+  "checks": 1024,
+  "counts": {
+    "miss": 786,
+    "isolated": 174,
+    "coplanar": 64
+  },
+  "disagreements": 0,
+  "scope": "JS translation of exact integer disk predicate against separately structured rational geometric oracle. Not Python execution."
+}

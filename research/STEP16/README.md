@@ -1,0 +1,9 @@
+# Step16 — training-only continuous planar disk diagnostic
+
+See engine/STEP15_STEP16_WORKSTATION.md for equations, scope and limitations. Uses unchanged STEP11 support-ball evaluator as comparator. Requires existing Python311 with NumPy/SciPy. Inputs pinned by SHA256: argon_step6_correspondences.npz, 2026-11-30--20-02-18.r3d, target180 Step12 training_view_evidence.npz from argon_step12_consistency_20261201_103643. Private inputs and generated NPZs never commit. All three predictions written before target measurements opened. Target pose/intrinsics supplied; development holdout only. Fixed stride4, radius2mm, 3x3 all-no-conflict, 8mm neighbor distance, 0.5mm normal-distance gate, 2mm axial front grouping, RGB range .10, cap4096. Compare full no-conflict balls, matched balls and matched disks. Exact represented narrowphase, approximate candidate search/fitting gates; no calibrated uncertainty or physical visibility proof. New disk policy uses exact rational camera and different front rule; not isolated one-factor change. Record own/common coverage and errors; retain negative outcomes. No actual Python run yet.
+
+Run from repo root:
+    & $PyExe research/STEP16/selftest.py
+    & $PyExe research/STEP16/planar_holdout.py --step6 "$D\argon_step6_correspondences.npz" --r3d "$D\2026-11-30--20-02-18.r3d" --evidence "$D\argon_step12_consistency_20261201_103643\training_view_evidence.npz" --out "$D\argon_step16_planar"
+
+Fresh output directory required. Verify each exit code. Share report.json only initially; retain private patches and predictions. If a pinned identity differs, stop rather than change expected digest. Later: broaden to other folds only after reviewing this diagnostic; fit support domains and richer rational graphs, optical integration, then fresh capture validation.
