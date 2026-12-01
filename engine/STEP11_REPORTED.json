@@ -1,0 +1,83 @@
+{
+  "evidence": "Owner supplied Step11 workstation reports, 2026-12-01; no independent binary rehash or execution by assistant",
+  "source_commit": "07016c4892339b337a045f2a37f87ed1c83587b5",
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "synthetic_controls_reported_pass": true
+  },
+  "atlas": {
+    "step6_sha256": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+    "step9_sha256": "c68406cacbfd657b9224a39157611194fd0e626ac4a401ca60a03e66508c4bc9",
+    "anchors": 698968,
+    "observations": 1405032,
+    "exact_rational_kan_height_mismatch_components": 0,
+    "exact_dyadic_frame_xyz_mismatch_components": 0,
+    "rgb_source_mismatch_components": 0,
+    "nonforeground_handles": 0,
+    "missing_foreground_handle_count": 0,
+    "histogram": [
+      0,
+      349542,
+      162646,
+      86459,
+      60770,
+      20320,
+      8476,
+      10755
+    ],
+    "pairs": 1342838,
+    "diameter_over_8mm": 1591,
+    "diameter_over_4mm": 53237,
+    "max_diameter_mm": 12.837090791920106,
+    "anchors_with_heldout_handles": 199994,
+    "heldout_only_groups": 56330,
+    "mixed_heldout_groups_no_training_anchor_equal": 74620,
+    "sidecar_reference_replay": true,
+    "sidecar_exact_decoder_replay": true,
+    "sidecar_bytes": 10181941,
+    "sidecar_sha256": "19c8baea8f67e007e8ca0eaef84c7349b970f3cce1784231945d2c93c8484fe6"
+  },
+  "ray": {
+    "training_frames": [
+      0,
+      60,
+      120,
+      240,
+      300,
+      329
+    ],
+    "target": 180,
+    "points_per_training_frame": 307200,
+    "stride": 4,
+    "radius_mm": 2,
+    "candidate_cap": 4096,
+    "depth_gate_mm": 4,
+    "rgb_range_gate": 0.1,
+    "predictions_sha256": "23b830732be956a9901d04fca119fb2d1e54d8dfcee6a47c97c11657b633cd2d",
+    "r3d_sha256": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+    "queries": 19200,
+    "state_counts": [
+      98,
+      4436,
+      9092,
+      5574,
+      0
+    ],
+    "valid_crop": 12456,
+    "admitted_crop": 9719,
+    "admitted_crop_fraction": 0.7802665382145151,
+    "proxy_hit_crop_fraction": 1,
+    "median_depth_error_mm": 7.542102439519804,
+    "p90_depth_error_mm": 54.4779153297322,
+    "rgb_mae": 0.1487025667224225,
+    "rgb_psnr_db": 13.885454933902592
+  },
+  "recomputed_aggregate_checks": {
+    "anchors": 698968,
+    "observations": 1405032,
+    "pairs": 1342838,
+    "ray_states": 19200
+  }
+}
