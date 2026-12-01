@@ -1,0 +1,199 @@
+{
+  "evidence": "Owner report transcription, 2026-12-01; no independent binary rehash",
+  "source_commit": "6cc8474b13858154910db02319e0eaee6c815afc",
+  "report": {
+    "scope": "Pose-conditioned development holdout, six training views, no target measurements in prediction; approximate proxy balls and experimental cross-view gates, not certified visibility.",
+    "target": 180,
+    "training_frames": [
+      0,
+      60,
+      120,
+      240,
+      300,
+      329
+    ],
+    "queries": 19200,
+    "stride": 4,
+    "radius_mm": 2,
+    "tolerance_mm": 4,
+    "smooth_mm": 4,
+    "candidate_cap": 4096,
+    "input_step6_sha256": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+    "input_r3d_sha256": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+    "training_evidence_sha256": "9e09856e1f3962e626b42c37fc6db4e5eeff10e8f41c4e49d9723a79710f42bc",
+    "prediction_sha256": {
+      "baseline": "23b830732be956a9901d04fca119fb2d1e54d8dfcee6a47c97c11657b633cd2d",
+      "no_conflict": "9a59bb863ea7c603222ec526b1de66840afcd9be86ce8c8ac49346223a73d59c",
+      "supported_no_conflict": "7408aad1a96d8ced42a474c5e5f8c247bc3c174f049cfad6b1d645eed74748d9"
+    },
+    "source_counts": [
+      {
+        "frame": 0,
+        "base": 307200,
+        "one_or_more_supports": 178493,
+        "one_or_more_conflicts": 60697,
+        "support_and_conflict": 34242
+      },
+      {
+        "frame": 60,
+        "base": 307200,
+        "one_or_more_supports": 179121,
+        "one_or_more_conflicts": 85224,
+        "support_and_conflict": 65703
+      },
+      {
+        "frame": 120,
+        "base": 307200,
+        "one_or_more_supports": 182380,
+        "one_or_more_conflicts": 77016,
+        "support_and_conflict": 51699
+      },
+      {
+        "frame": 240,
+        "base": 307200,
+        "one_or_more_supports": 210171,
+        "one_or_more_conflicts": 44329,
+        "support_and_conflict": 21338
+      },
+      {
+        "frame": 300,
+        "base": 307200,
+        "one_or_more_supports": 212430,
+        "one_or_more_conflicts": 43519,
+        "support_and_conflict": 28167
+      },
+      {
+        "frame": 329,
+        "base": 307200,
+        "one_or_more_supports": 200832,
+        "one_or_more_conflicts": 35735,
+        "support_and_conflict": 24273
+      }
+    ],
+    "common_crop_admitted": 6618,
+    "variants": {
+      "baseline": {
+        "source_points": 1843200,
+        "own_admitted_metrics": {
+          "state_counts": {
+            "0": 98,
+            "1": 4436,
+            "2": 9092,
+            "3": 5574,
+            "4": 0
+          },
+          "valid_crop": 12456,
+          "admitted_crop": 9719,
+          "admitted_fraction": 0.7802665382145151,
+          "median_axial_depth_error_mm": 7.542102439519804,
+          "p90_axial_depth_error_mm": 54.4779153297322,
+          "rgb_mae": 0.1487025667224225,
+          "rgb_psnr_db": 13.885454933902592
+        },
+        "common_admitted_metrics": {
+          "state_counts": {
+            "0": 98,
+            "1": 4436,
+            "2": 9092,
+            "3": 5574,
+            "4": 0
+          },
+          "valid_crop": 6618,
+          "admitted_crop": 6618,
+          "admitted_fraction": 1,
+          "median_axial_depth_error_mm": 6.805787813689374,
+          "p90_axial_depth_error_mm": 55.670794632854154,
+          "rgb_mae": 0.1448836104767092,
+          "rgb_psnr_db": 14.066311752374434
+        }
+      },
+      "no_conflict": {
+        "source_points": 1496680,
+        "own_admitted_metrics": {
+          "state_counts": {
+            "0": 98,
+            "1": 5695,
+            "2": 7995,
+            "3": 5412,
+            "4": 0
+          },
+          "valid_crop": 12456,
+          "admitted_crop": 8384,
+          "admitted_fraction": 0.6730892742453436,
+          "median_axial_depth_error_mm": 2.9762928264910338,
+          "p90_axial_depth_error_mm": 10.078314252890523,
+          "rgb_mae": 0.09410553486740256,
+          "rgb_psnr_db": 18.245257111524353
+        },
+        "common_admitted_metrics": {
+          "state_counts": {
+            "0": 98,
+            "1": 5695,
+            "2": 7995,
+            "3": 5412,
+            "4": 0
+          },
+          "valid_crop": 6618,
+          "admitted_crop": 6618,
+          "admitted_fraction": 1,
+          "median_axial_depth_error_mm": 2.817072766505585,
+          "p90_axial_depth_error_mm": 8.49554345466937,
+          "rgb_mae": 0.09603694861587182,
+          "rgb_psnr_db": 18.32267394288394
+        }
+      },
+      "supported_no_conflict": {
+        "source_points": 938005,
+        "own_admitted_metrics": {
+          "state_counts": {
+            "0": 3713,
+            "1": 5641,
+            "2": 4532,
+            "3": 5314,
+            "4": 0
+          },
+          "valid_crop": 12456,
+          "admitted_crop": 7562,
+          "admitted_fraction": 0.607096981374438,
+          "median_axial_depth_error_mm": 2.7779243550034307,
+          "p90_axial_depth_error_mm": 8.57122252990293,
+          "rgb_mae": 0.09984671822030125,
+          "rgb_psnr_db": 17.285300041263792
+        },
+        "common_admitted_metrics": {
+          "state_counts": {
+            "0": 3713,
+            "1": 5641,
+            "2": 4532,
+            "3": 5314,
+            "4": 0
+          },
+          "valid_crop": 6618,
+          "admitted_crop": 6618,
+          "admitted_fraction": 1,
+          "median_axial_depth_error_mm": 2.758182379662771,
+          "p90_axial_depth_error_mm": 8.099341960742388,
+          "rgb_mae": 0.1002405030269843,
+          "rgb_psnr_db": 17.44115908264976
+        }
+      }
+    }
+  },
+  "derived": {
+    "source_evidence_partition": {
+      "support_only": 938005,
+      "conflict_only": 121098,
+      "both": 225422,
+      "neither": 558675
+    },
+    "common_crop_fraction_of_full_valid_crop": 0.5313102119460501,
+    "baseline_reported_prediction_hash_match": true,
+    "no_conflict_common_median_improvement": 2.415907709097468,
+    "no_conflict_common_p90_improvement": 6.552940954266563,
+    "strict_common_p90_improvement": 6.873496007785718,
+    "no_conflict_common_psnr_gain_db": 4.256362190509508,
+    "no_conflict_common_mse_ratio": 2.6646257414422574,
+    "no_conflict_admitted_count_change": -1335,
+    "strict_vs_no_conflict_admitted_count_change": -822
+  }
+}
