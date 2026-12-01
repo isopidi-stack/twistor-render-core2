@@ -1,0 +1,258 @@
+{
+  "source_commit": "cf54b5b4fe267a4ddc4c4e00c531634d05b570a7",
+  "evidence": "Numerical transcription of owner Step18 terminal output; uploaded JSON is Step17 report, matches prior ledger. No independent binary rehash or Step18 raw report authentication. Historical baseline metrics copied from matching Step17 ledger.",
+  "report": {
+    "scope": "Saved-history incidence preference within original front group; exact integer classification, heuristic display, pose-conditioned development holdout. No intersection recomputation, physical visibility proof or new capture validation.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "r3d": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+      "patches": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36",
+      "history": "2f27a7f0bf77d9b6f8d3c942bfbd43d6c72cc7ac4bbff09ead569ce24b352874",
+      "square_zero": "662e356d48b778accd0c1da7c748849ab7ebad389087373d0c7afeeabf1d8758",
+      "square_band": "9b619762300add69ffa2a343aae069280914ee32285d08621ca79bcb48373c2b"
+    },
+    "queries": 19200,
+    "target": 180,
+    "baseline_array_parity": true,
+    "union_and_interval_stats_parity": true,
+    "incidence_squared_threshold": "1/16",
+    "prediction_sha256": {
+      "square_zero": "b36da66c9864afe6aed2db8f1f485aacefbf40a7e3f76f903beee6d854e674f5",
+      "square_band": "f6878272077bb0bce04753d70cefa2d3bca7d44acb6572f795428f903efb19e1"
+    },
+    "variants": {
+      "square_zero": {
+        "front_mixed_rays": 159,
+        "grazing_only_fallback_rays": 87,
+        "foreground_admission_gained": 15,
+        "foreground_admission_lost": 0,
+        "full_grid_state_transition": [
+          [
+            291,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6190,
+            8,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            7658,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            5041,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7808,
+          "coverage": 0.6268464996788696,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09366305484929613,
+          "rgb_psnr_db": 17.751097610280198
+        },
+        "preferred_own": {
+          "valid": 12456,
+          "admitted": 7823,
+          "coverage": 0.6280507385998716,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6190,
+            "2": 7671,
+            "3": 5048,
+            "4": 0
+          },
+          "median_depth_mm": 2.5794395255750446,
+          "p90_depth_mm": 9.854922013184831,
+          "rgb_mae": 0.09367930733257217,
+          "rgb_psnr_db": 17.751946291438898
+        },
+        "baseline_common": {
+          "valid": 7808,
+          "admitted": 7808,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09366305484929613,
+          "rgb_psnr_db": 17.751097610280198
+        },
+        "preferred_common": {
+          "valid": 7808,
+          "admitted": 7808,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6190,
+            "2": 7671,
+            "3": 5048,
+            "4": 0
+          },
+          "median_depth_mm": 2.5755056402713414,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09367680325451641,
+          "rgb_psnr_db": 17.750270860333284
+        }
+      },
+      "square_band": {
+        "front_mixed_rays": 192,
+        "grazing_only_fallback_rays": 95,
+        "foreground_admission_gained": 23,
+        "foreground_admission_lost": 0,
+        "full_grid_state_transition": [
+          [
+            288,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6199,
+            15,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            7657,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            5027,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7794,
+          "coverage": 0.6257225433526011,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.09348287903460084,
+          "rgb_psnr_db": 17.773874958664045
+        },
+        "preferred_own": {
+          "valid": 12456,
+          "admitted": 7817,
+          "coverage": 0.6275690430314708,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6199,
+            "2": 7678,
+            "3": 5035,
+            "4": 0
+          },
+          "median_depth_mm": 2.5935799084947364,
+          "p90_depth_mm": 9.837465266942852,
+          "rgb_mae": 0.09345406055482008,
+          "rgb_psnr_db": 17.77791546746925
+        },
+        "baseline_common": {
+          "valid": 7794,
+          "admitted": 7794,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.09348287903460084,
+          "rgb_psnr_db": 17.773874958664045
+        },
+        "preferred_common": {
+          "valid": 7794,
+          "admitted": 7794,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6199,
+            "2": 7678,
+            "3": 5035,
+            "4": 0
+          },
+          "median_depth_mm": 2.586254024530027,
+          "p90_depth_mm": 9.806836063475748,
+          "rgb_mae": 0.09349571011421792,
+          "rgb_psnr_db": 17.77320479325109
+        }
+      }
+    }
+  },
+  "derived": {
+    "square_zero": {
+      "mixed_fraction": 0.00828125,
+      "common_median_delta_mm": -0.0013553853259189452,
+      "common_p90_delta_mm": 0,
+      "common_psnr_delta_db": -0.000826749946913452,
+      "full_grid_multiview_to_single": 5,
+      "own_p90_delta_mm": 0.052704661037443756
+    },
+    "square_band": {
+      "mixed_fraction": 0.01,
+      "common_median_delta_mm": -0.0026110523850539913,
+      "common_p90_delta_mm": -0.00003676907545013819,
+      "common_psnr_delta_db": -0.0006701654129557255,
+      "full_grid_multiview_to_single": 6,
+      "own_p90_delta_mm": 0.03059243439165371
+    }
+  }
+}

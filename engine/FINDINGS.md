@@ -70,3 +70,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step17 results / Step18 continuation (2026-12-01)
 [Step17–18 evidence and design](STEP17_STEP18_WORKSTATION.md): 7731 common rays, thickness essentially neutral for prediction error; max disconnected components 324 -> 23, not physical identity or speedup. Report/log parsed parity, binary rehash unavailable. [Step18](../research/STEP18/README.md) exact incidence classification with original front-local preference and grazing fallback; requires original display array parity before scoring. Actual Python execution pending. No historical executable change or private data publication.
+
+## Step18 results / Step19 continuation (2026-12-01)
+[Step18–19](STEP18_STEP19_WORKSTATION.md): reported original array/union parity, 15/23 additional admissions, negligible common error changes. Uploaded report is Step17; Step18 terminal transcription, binary rehash unavailable. [Step19](../research/STEP19/README.md) adaptive subset clipping, fixed empirical thickness thresholds, separate gate diagnostics, no incidence combination, no candidate search. Actual Python execution pending. Preserve all original histories and old executables.
