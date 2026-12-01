@@ -82,3 +82,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step21A results / Step21B continuation (2026-12-01)
 [Step21A–B](STEP21A_STEP21B_WORKSTATION.md): matched residual-band width-pass 12437, balanced MAE best .082382, nearest PSNR best18.538dB; newly admitted balanced beats nearest by .691dB and 27.17% MAE. Between-view variance97.576% newly admitted, within-view75.086% remaining rejected. Ungated diagnostics not acceptance; report/log parsed parity, raw rehash unavailable. [Step21B](../research/STEP21B/README.md) exact 8/16mm per-view affine versus constant fit, exact serialized residual replay and correlated internal validation; no target180 or ray evaluation. Python execution pending. Preserve all prior executables and private data.
+
+## Step21B results / Step21C continuation (2026-12-01)
+[Step21B–C](STEP21B_STEP21C_WORKSTATION.md): 16344/9560 affine charts, exact fitted-center replay741860/912535 reported; supported validation P90 .18518/.33832mm, 4.95x/5.14x vs constant; empirical bands miss10895/4955 validation samples. Report count reconciliation, binary rehash unavailable. [Step21C](../research/STEP21C/README.md) exact serialized constant/affine zero-width chart ray test on development frame180, shared footprint/search and Step20 observer, Python execution pending. Preserve old executables and private data.

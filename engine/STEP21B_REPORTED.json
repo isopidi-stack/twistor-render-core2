@@ -1,0 +1,238 @@
+{
+  "source_commit": "ae7501b6324047140ebcbf175df193e3c7a0a149",
+  "evidence": "Uploaded numerical report; count reconciliation only, no independent raw rehash or terminal log",
+  "report": {
+    "scope": "Exact represented integer-coordinate affine fit, per-source world-cell charts; internal conditional interpolation diagnostic, no target180 measurement or ray evaluation.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "patches": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36"
+    },
+    "source_frames": [
+      0,
+      60,
+      120,
+      240,
+      300,
+      329
+    ],
+    "source_centers": 1280040,
+    "fit_split": "(row+column)%4 != 0",
+    "min_fit_samples": 16,
+    "support_halfwidth_mm": 2,
+    "scales": {
+      "8": {
+        "training_groups": 58362,
+        "too_small_groups": 42018,
+        "rank_deficient_groups": 0,
+        "fitted_charts": 16344,
+        "fitted_train_samples": 741860,
+        "training_samples": 960003,
+        "validation_samples": 320037,
+        "exact_training_replay_samples": 741860,
+        "model_sha256": "5323a410032cfa1bb1c48aeb5f8ba415e04f6f2b284c4170588b20d185dfb919",
+        "model_bytes": 13769358,
+        "validation_chart_mapped": 246550,
+        "validation_footprint_supported": 246457,
+        "validation_unmapped": 73487,
+        "validation_mapped_outside_footprint": 93,
+        "models": {
+          "constant": {
+            "train": {
+              "count": 741860,
+              "mae_mm": 0.34277955462861337,
+              "median_abs_mm": 0.14686868686868687,
+              "p90_abs_mm": 0.91375,
+              "rmse_mm": 0.6047769575104198,
+              "max_abs_mm": 7.616875
+            },
+            "validation_mapped": {
+              "count": 246550,
+              "mae_mm": 0.343523887584669,
+              "median_abs_mm": 0.14647338935574228,
+              "p90_abs_mm": 0.917142857142857,
+              "rmse_mm": 0.6079207494800741,
+              "max_abs_mm": 6.9674000000000005
+            },
+            "validation_supported": {
+              "count": 246457,
+              "mae_mm": 0.34347668586032076,
+              "median_abs_mm": 0.14648936170212765,
+              "p90_abs_mm": 0.916961791831357,
+              "rmse_mm": 0.6078056767072,
+              "max_abs_mm": 6.9674000000000005
+            },
+            "validation_supported_inside_train_extrema": 238298
+          },
+          "affine": {
+            "train": {
+              "count": 741860,
+              "mae_mm": 0.08506875664136986,
+              "median_abs_mm": 0.048240026244935695,
+              "p90_abs_mm": 0.180825931253479,
+              "rmse_mm": 0.17183045716216935,
+              "max_abs_mm": 6.14446851552559
+            },
+            "validation_mapped": {
+              "count": 246550,
+              "mae_mm": 0.08700458508824514,
+              "median_abs_mm": 0.04961744051445048,
+              "p90_abs_mm": 0.185241817406559,
+              "rmse_mm": 0.17715579920771732,
+              "max_abs_mm": 6.647770567634937
+            },
+            "validation_supported": {
+              "count": 246457,
+              "mae_mm": 0.08696861217434021,
+              "median_abs_mm": 0.04961165754357637,
+              "p90_abs_mm": 0.18517759847155638,
+              "rmse_mm": 0.17706071750922006,
+              "max_abs_mm": 6.647770567634937
+            },
+            "validation_supported_inside_train_extrema": 235562
+          }
+        },
+        "diagnostics_sha256": "b41e3bccccf912ae717222dc2bcd7504d68fa825d334b61d81e6b1e600af7b20"
+      },
+      "16": {
+        "training_groups": 17129,
+        "too_small_groups": 7569,
+        "rank_deficient_groups": 0,
+        "fitted_charts": 9560,
+        "fitted_train_samples": 912535,
+        "training_samples": 960003,
+        "validation_samples": 320037,
+        "exact_training_replay_samples": 912535,
+        "model_sha256": "2606f9484fef2ca958be8f8301cd234affda9f975e987f0b7d872e66aa81bd9b",
+        "model_bytes": 18136281,
+        "validation_chart_mapped": 303894,
+        "validation_footprint_supported": 292499,
+        "validation_unmapped": 16143,
+        "validation_mapped_outside_footprint": 11395,
+        "models": {
+          "constant": {
+            "train": {
+              "count": 912535,
+              "mae_mm": 0.6744945759718682,
+              "median_abs_mm": 0.30568,
+              "p90_abs_mm": 1.756484842725458,
+              "rmse_mm": 1.1452337837348423,
+              "max_abs_mm": 13.885446428571429
+            },
+            "validation_mapped": {
+              "count": 303894,
+              "mae_mm": 0.6749290427093831,
+              "median_abs_mm": 0.3053075238853503,
+              "p90_abs_mm": 1.7644168709776282,
+              "rmse_mm": 1.147302225241022,
+              "max_abs_mm": 12.395446428571429
+            },
+            "validation_supported": {
+              "count": 292499,
+              "mae_mm": 0.6588066492191547,
+              "median_abs_mm": 0.291625,
+              "p90_abs_mm": 1.7399529411764714,
+              "rmse_mm": 1.1371395684487489,
+              "max_abs_mm": 12.395446428571429
+            },
+            "validation_supported_inside_train_extrema": 288312
+          },
+          "affine": {
+            "train": {
+              "count": 912535,
+              "mae_mm": 0.15274012971645087,
+              "median_abs_mm": 0.08132397157916013,
+              "p90_abs_mm": 0.33260929488953767,
+              "rmse_mm": 0.3153791178845148,
+              "max_abs_mm": 12.790938537987397
+            },
+            "validation_mapped": {
+              "count": 303894,
+              "mae_mm": 0.1540119094147344,
+              "median_abs_mm": 0.08224539952804075,
+              "p90_abs_mm": 0.3351375042328611,
+              "rmse_mm": 0.31896620068067766,
+              "max_abs_mm": 12.001149658054043
+            },
+            "validation_supported": {
+              "count": 292499,
+              "mae_mm": 0.15523134388838972,
+              "median_abs_mm": 0.0822996821362333,
+              "p90_abs_mm": 0.33832207231440514,
+              "rmse_mm": 0.3223197351756723,
+              "max_abs_mm": 12.001149658054043
+            },
+            "validation_supported_inside_train_extrema": 287544
+          }
+        },
+        "diagnostics_sha256": "f52268f103fb6eb18bb825b6501369550ec56574c3712d0d5121fb8e119fdb65"
+      }
+    },
+    "common_supported_samples": 246457,
+    "common_supported_height_diagnostics": {
+      "8": {
+        "constant": {
+          "count": 246457,
+          "mae_mm": 0.34347668586032076,
+          "median_abs_mm": 0.14648936170212765,
+          "p90_abs_mm": 0.916961791831357,
+          "rmse_mm": 0.6078056767072,
+          "max_abs_mm": 6.9674000000000005
+        },
+        "affine": {
+          "count": 246457,
+          "mae_mm": 0.08696861217434021,
+          "median_abs_mm": 0.04961165754357637,
+          "p90_abs_mm": 0.18517759847155638,
+          "rmse_mm": 0.17706071750922006,
+          "max_abs_mm": 6.647770567634937
+        }
+      },
+      "16": {
+        "constant": {
+          "count": 246457,
+          "mae_mm": 0.6176700111966993,
+          "median_abs_mm": 0.25501908396946565,
+          "p90_abs_mm": 1.6702327769687462,
+          "rmse_mm": 1.1166222154074015,
+          "max_abs_mm": 11.449352517985613
+        },
+        "affine": {
+          "count": 246457,
+          "mae_mm": 0.15928000281541113,
+          "median_abs_mm": 0.08634910262925903,
+          "p90_abs_mm": 0.34825321086910527,
+          "rmse_mm": 0.3199258405892028,
+          "max_abs_mm": 8.966727201279047
+        }
+      }
+    }
+  },
+  "derived": {
+    "8": {
+      "training_fit_fraction": 0.7727684184320257,
+      "validation_supported_fraction": 0.7700890834497262,
+      "affine_mae_improvement": 3.9494327582435815,
+      "affine_p90_improvement": 4.951796542345828,
+      "affine_extrema_coverage": 0.9557935055608078,
+      "constant_extrema_coverage": 0.9668948335815173,
+      "affine_extrema_misses": 10895,
+      "model_bytes_per_fitted_sample": 18.56058825115251
+    },
+    "16": {
+      "training_fit_fraction": 0.950554321184413,
+      "validation_supported_fraction": 0.9139536991035412,
+      "affine_mae_improvement": 4.2440310875156255,
+      "affine_p90_improvement": 5.142889227633722,
+      "affine_extrema_coverage": 0.9830597711445167,
+      "constant_extrema_coverage": 0.985685421146739,
+      "affine_extrema_misses": 4955,
+      "model_bytes_per_fitted_sample": 19.87461412438975
+    },
+    "common": {
+      "samples": 246457,
+      "extra_16mm_supported": 46042,
+      "ratio_16_to_8_affine_mae": 1.831465385421042,
+      "ratio_16_to_8_affine_p90": 1.880644385409273
+    }
+  }
+}
