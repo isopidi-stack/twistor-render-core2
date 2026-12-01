@@ -46,3 +46,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step19 results / Step20 continuation (2026-12-01)
 [Step19–20](STEP19_STEP20_WORKSTATION.md): adaptive support mixed, color PSNR lower; original band 6204/6222 unresolved RGB-only, 14 width-only, 4 both. Baseline report parity and gate accounting verified, binary access unavailable. [Step20](../research/STEP20/README.md) fixed original Step17 geometry, separate width-pass depth and nearest-angular-view color; new cohort scored separately. Python execution pending; original histories and core preserved.
+
+## Step20 results / Step21A continuation (2026-12-01)
+[Step20–21A](STEP20_STEP21A_WORKSTATION.md): fixed geometry directional color reaches 95.76%/95.58% crop coverage, gains 4120/4112, no losses; common RGB PSNR +0.301/+0.299dB, newly admitted P90 4.214/4.240mm. Own depth improvements population effects. Report/log parsed parity, no independent raw rehash. [Step21A](../research/STEP21A/README.md) matched ungated pooled/equal-view/nearest color controls and within/between-view variation, mandatory replay parity. Python execution pending. Preserve histories, original executables and formal separation.

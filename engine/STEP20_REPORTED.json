@@ -1,0 +1,286 @@
+{
+  "source_commit": "4a46155b137dccf9f2b2b74b59213c842695c02d",
+  "evidence": "Owner terminal/report parsed parity and reconciled numerical aggregates; no independent raw binary rehash",
+  "report": {
+    "scope": "Original Step17 fixed geometric front; nearest angular training-view color, exact signed cosine order, binary64 RGB; model-width validity not physical accuracy; development holdout.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "r3d": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+      "patches": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36",
+      "history": "2f27a7f0bf77d9b6f8d3c942bfbd43d6c72cc7ac4bbff09ead569ce24b352874",
+      "square_zero": "662e356d48b778accd0c1da7c748849ab7ebad389087373d0c7afeeabf1d8758",
+      "square_band": "9b619762300add69ffa2a343aae069280914ee32285d08621ca79bcb48373c2b"
+    },
+    "target": 180,
+    "queries": 19200,
+    "baseline_array_parity": true,
+    "interval_parity": true,
+    "fixed_geometry_bounds_and_common_depth_parity": true,
+    "prediction_sha256": {
+      "square_zero": "c467968f62df48f5676dc45e593c661815eac7961efee1cd751b426e11f703f5",
+      "square_band": "a7550142e58f8876ab7efef3bcea23d0aaa18f29f14bc2647ea5cbfb98f088ec"
+    },
+    "variants": {
+      "square_zero": {
+        "baseline_gate_counts_full_grid": {
+          "0": 291,
+          "1": 12704,
+          "2": 0,
+          "3": 6205,
+          "4": 0,
+          "5": 0
+        },
+        "geometry_valid_crop": 12454,
+        "foreground_admission_gained": 4120,
+        "foreground_admission_lost": 0,
+        "geometry_all_width_pass": {
+          "count": 12454,
+          "median_depth_mm": 2.329055077633674,
+          "p90_depth_mm": 8.20521473247426
+        },
+        "geometry_previously_color_rejected": {
+          "count": 4646,
+          "median_depth_mm": 2.104685668001621,
+          "p90_depth_mm": 4.913672119174873
+        },
+        "geometry_still_color_rejected": {
+          "count": 526,
+          "median_depth_mm": 3.3426055879350045,
+          "p90_depth_mm": 8.14100705576043
+        },
+        "color_view_counts_full_grid": {
+          "0": 841,
+          "60": 1276,
+          "120": 4334,
+          "240": 7562,
+          "300": 3604,
+          "329": 1292,
+          "-1": 291
+        },
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7808,
+          "coverage": 0.6268464996788696,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09366305484929613,
+          "rgb_psnr_db": 17.751097610280198
+        },
+        "directional_own": {
+          "valid": 12456,
+          "admitted": 11928,
+          "coverage": 0.9576107899807321,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 665,
+            "2": 7658,
+            "3": 10586,
+            "4": 0
+          },
+          "median_depth_mm": 2.2952601471358247,
+          "p90_depth_mm": 8.206365278670026,
+          "rgb_mae": 0.08820165972224976,
+          "rgb_psnr_db": 18.43444813579964
+        },
+        "baseline_common": {
+          "valid": 7808,
+          "admitted": 7808,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09366305484929613,
+          "rgb_psnr_db": 17.751097610280198
+        },
+        "directional_common": {
+          "valid": 7808,
+          "admitted": 7808,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 665,
+            "2": 7658,
+            "3": 10586,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.08869955663839282,
+          "rgb_psnr_db": 18.05203660856725
+        },
+        "newly_admitted": {
+          "valid": 4120,
+          "admitted": 4120,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 665,
+            "2": 7658,
+            "3": 10586,
+            "4": 0
+          },
+          "median_depth_mm": 2.013931981697331,
+          "p90_depth_mm": 4.214087575820479,
+          "rgb_mae": 0.08725807255689903,
+          "rgb_psnr_db": 19.266970257902873
+        }
+      },
+      "square_band": {
+        "baseline_gate_counts_full_grid": {
+          "0": 288,
+          "1": 12690,
+          "2": 14,
+          "3": 6204,
+          "4": 4,
+          "5": 0
+        },
+        "geometry_valid_crop": 12437,
+        "foreground_admission_gained": 4112,
+        "foreground_admission_lost": 0,
+        "geometry_all_width_pass": {
+          "count": 12437,
+          "median_depth_mm": 2.3419809778806866,
+          "p90_depth_mm": 8.188838725551447
+        },
+        "geometry_previously_color_rejected": {
+          "count": 4643,
+          "median_depth_mm": 2.1138027052937103,
+          "p90_depth_mm": 4.924967059874619
+        },
+        "geometry_still_color_rejected": {
+          "count": 531,
+          "median_depth_mm": 3.4176473689821463,
+          "p90_depth_mm": 8.229162483350871
+        },
+        "color_view_counts_full_grid": {
+          "0": 848,
+          "60": 1277,
+          "120": 4319,
+          "240": 7532,
+          "300": 3610,
+          "329": 1308,
+          "-1": 306
+        },
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7794,
+          "coverage": 0.6257225433526011,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.09348287903460084,
+          "rgb_psnr_db": 17.773874958664045
+        },
+        "directional_own": {
+          "valid": 12456,
+          "admitted": 11906,
+          "coverage": 0.955844572896596,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 692,
+            "2": 7657,
+            "3": 10563,
+            "4": 0
+          },
+          "median_depth_mm": 2.305053193792095,
+          "p90_depth_mm": 8.179050283909362,
+          "rgb_mae": 0.08812222297749109,
+          "rgb_psnr_db": 18.452598390199853
+        },
+        "baseline_common": {
+          "valid": 7794,
+          "admitted": 7794,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.09348287903460084,
+          "rgb_psnr_db": 17.773874958664045
+        },
+        "directional_common": {
+          "valid": 7794,
+          "admitted": 7794,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 692,
+            "2": 7657,
+            "3": 10563,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.08857275921266064,
+          "rgb_psnr_db": 18.072449382225543
+        },
+        "newly_admitted": {
+          "valid": 4112,
+          "admitted": 4112,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 692,
+            "2": 7657,
+            "3": 10563,
+            "4": 0
+          },
+          "median_depth_mm": 2.0321564499307385,
+          "p90_depth_mm": 4.240036223148447,
+          "rgb_mae": 0.08726826397532389,
+          "rgb_psnr_db": 19.27958950900225
+        }
+      }
+    }
+  },
+  "derived": {
+    "square_zero": {
+      "net_coverage_percentage_points": 33.07642903018625,
+      "geometry_width_pass_fraction": 0.9998394348105331,
+      "prior_rgb_rejected_recovery_fraction": 0.8867843306069737,
+      "common_psnr_delta_db": 0.3009389982870516,
+      "common_rgb_mae_relative_reduction": 0.05299312753453933,
+      "own_psnr_delta_db": 0.6833505255194439,
+      "new_cohort_p90_mm": 4.214087575820479,
+      "weighted_mae_reconstructed": 0.08820165972224978,
+      "weighted_psnr_reconstructed_db": 18.43444813579964,
+      "unresolved_crop": 528
+    },
+    "square_band": {
+      "net_coverage_percentage_points": 33.012202954399484,
+      "geometry_width_pass_fraction": 0.9984746307000643,
+      "prior_rgb_rejected_recovery_fraction": 0.8856342881757484,
+      "common_psnr_delta_db": 0.2985744235614973,
+      "common_rgb_mae_relative_reduction": 0.05252426832214718,
+      "own_psnr_delta_db": 0.6787234315358077,
+      "new_cohort_p90_mm": 4.240036223148447,
+      "weighted_mae_reconstructed": 0.08812222297749109,
+      "weighted_psnr_reconstructed_db": 18.45259839019985,
+      "unresolved_crop": 550
+    }
+  }
+}
