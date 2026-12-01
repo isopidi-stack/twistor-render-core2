@@ -1,0 +1,358 @@
+{
+  "source_commit": "8f7c3ba7a2f4d156013615bdab8d60ba1a095057",
+  "evidence": "Uploaded owner terminal/report parsed parity; aggregate reconciliation; no independent binary rehash",
+  "report": {
+    "scope": "Serialized training-only constant/affine charts, exact represented ray/support intersections; approximate broadphase and heuristic observer, development target180, not physical qualification.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "r3d": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+      "patches": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36",
+      "charts8": "5323a410032cfa1bb1c48aeb5f8ba415e04f6f2b284c4170588b20d185dfb919",
+      "charts16": "2606f9484fef2ca958be8f8301cd234affda9f975e987f0b7d872e66aa81bd9b"
+    },
+    "queries": 19200,
+    "target": 180,
+    "common_all_admitted": 11294,
+    "common_all_geometry": 12033,
+    "scales": {
+      "8": {
+        "chart_count": 16344,
+        "shared_broadphase_radius_mm": 9.864959294567775,
+        "history_sha256": "ef9ecdac1f7695baf784cd86913f6e49101ef67ea7b0d775360d013f7ea033a4",
+        "stats": {
+          "constant": {
+            "patch_hits": 646426,
+            "hit_rays": 16762,
+            "coplanar_rays": 0,
+            "overflow_rays": 0
+          },
+          "affine": {
+            "patch_hits": 683182,
+            "hit_rays": 17189,
+            "coplanar_rays": 0,
+            "overflow_rays": 0
+          }
+        },
+        "prediction_sha256": {
+          "constant": "0c49b662dab4eda35c66e87a8e7200c30c633cd6953dae6926e9f4bf671dfb0a",
+          "affine": "c27925fc71382b8391dfebc503e104ebf82304b784424f74b0e3f51122745dcf"
+        },
+        "common_pair_admitted": 11600,
+        "common_pair_geometry": 12171,
+        "metrics": {
+          "constant": {
+            "own": {
+              "valid": 12456,
+              "admitted": 11775,
+              "coverage": 0.9453275529865125,
+              "state_counts_full_grid": {
+                "0": 2438,
+                "1": 464,
+                "2": 6969,
+                "3": 9329,
+                "4": 0
+              },
+              "median_depth_mm": 2.269185454530198,
+              "p90_depth_mm": 7.991687488910626,
+              "rgb_mae": 0.0903141771100651,
+              "rgb_psnr_db": 17.988790058237136
+            },
+            "common_pair": {
+              "valid": 11600,
+              "admitted": 11600,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 2438,
+                "1": 464,
+                "2": 6969,
+                "3": 9329,
+                "4": 0
+              },
+              "median_depth_mm": 2.260724236092221,
+              "p90_depth_mm": 7.906705775092166,
+              "rgb_mae": 0.09057646108611044,
+              "rgb_psnr_db": 17.971203489837393
+            },
+            "common_all": {
+              "valid": 11294,
+              "admitted": 11294,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 2438,
+                "1": 464,
+                "2": 6969,
+                "3": 9329,
+                "4": 0
+              },
+              "median_depth_mm": 2.2573064645098895,
+              "p90_depth_mm": 7.712182019824022,
+              "rgb_mae": 0.09110389948356133,
+              "rgb_psnr_db": 17.966253907591074
+            },
+            "geometry_own": {
+              "count": 12188,
+              "median_mm": 2.2916549949455467,
+              "p90_mm": 8.023586105203355
+            },
+            "geometry_common_pair": {
+              "count": 12171,
+              "median_mm": 2.290694151585948,
+              "p90_mm": 8.014526560064239
+            },
+            "geometry_common_all": {
+              "count": 12033,
+              "median_mm": 2.2889610483571854,
+              "p90_mm": 7.979286778029416
+            }
+          },
+          "affine": {
+            "own": {
+              "valid": 12456,
+              "admitted": 11801,
+              "coverage": 0.9474149004495825,
+              "state_counts_full_grid": {
+                "0": 2011,
+                "1": 554,
+                "2": 6910,
+                "3": 9725,
+                "4": 0
+              },
+              "median_depth_mm": 2.267044523285744,
+              "p90_depth_mm": 8.043933210288845,
+              "rgb_mae": 0.09034442827467389,
+              "rgb_psnr_db": 17.943488570115967
+            },
+            "common_pair": {
+              "valid": 11600,
+              "admitted": 11600,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 2011,
+                "1": 554,
+                "2": 6910,
+                "3": 9725,
+                "4": 0
+              },
+              "median_depth_mm": 2.262919352599896,
+              "p90_depth_mm": 7.999996413875494,
+              "rgb_mae": 0.090839098860787,
+              "rgb_psnr_db": 17.91832893095105
+            },
+            "common_all": {
+              "valid": 11294,
+              "admitted": 11294,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 2011,
+                "1": 554,
+                "2": 6910,
+                "3": 9725,
+                "4": 0
+              },
+              "median_depth_mm": 2.259822455163457,
+              "p90_depth_mm": 7.855231940388922,
+              "rgb_mae": 0.09126142060578525,
+              "rgb_psnr_db": 17.929598933958047
+            },
+            "geometry_own": {
+              "count": 12281,
+              "median_mm": 2.29729185450378,
+              "p90_mm": 8.111487008232942
+            },
+            "geometry_common_pair": {
+              "count": 12171,
+              "median_mm": 2.2948728973201105,
+              "p90_mm": 8.111487008232942
+            },
+            "geometry_common_all": {
+              "count": 12033,
+              "median_mm": 2.2948728973201105,
+              "p90_mm": 8.110847663028812
+            }
+          }
+        }
+      },
+      "16": {
+        "chart_count": 9560,
+        "shared_broadphase_radius_mm": 23.707080230665092,
+        "history_sha256": "ad5b740d40c45b1da730cb76ad6a976d625589aad1e1ae2e54a63043638936bd",
+        "stats": {
+          "constant": {
+            "patch_hits": 771112,
+            "hit_rays": 18273,
+            "coplanar_rays": 0,
+            "overflow_rays": 0
+          },
+          "affine": {
+            "patch_hits": 814301,
+            "hit_rays": 18805,
+            "coplanar_rays": 0,
+            "overflow_rays": 0
+          }
+        },
+        "prediction_sha256": {
+          "constant": "98ed86616d5efc873d4a537d0c35f43507c50ee6bbdf679f904bd074bda6ab98",
+          "affine": "cbf6858b7ab2328aaef61fb091a3ccb93aa280325dbb8d490cd74ef84a5e01be"
+        },
+        "common_pair_admitted": 11621,
+        "common_pair_geometry": 12283,
+        "metrics": {
+          "constant": {
+            "own": {
+              "valid": 12456,
+              "admitted": 11838,
+              "coverage": 0.9503853564547207,
+              "state_counts_full_grid": {
+                "0": 927,
+                "1": 554,
+                "2": 7381,
+                "3": 10338,
+                "4": 0
+              },
+              "median_depth_mm": 2.301888886911657,
+              "p90_depth_mm": 8.477220685931078,
+              "rgb_mae": 0.08865591367086613,
+              "rgb_psnr_db": 18.237169914194812
+            },
+            "common_pair": {
+              "valid": 11621,
+              "admitted": 11621,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 927,
+                "1": 554,
+                "2": 7381,
+                "3": 10338,
+                "4": 0
+              },
+              "median_depth_mm": 2.292527684215284,
+              "p90_depth_mm": 8.339450401801951,
+              "rgb_mae": 0.0889126050089501,
+              "rgb_psnr_db": 18.231469885588695
+            },
+            "common_all": {
+              "valid": 11294,
+              "admitted": 11294,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 927,
+                "1": 554,
+                "2": 7381,
+                "3": 10338,
+                "4": 0
+              },
+              "median_depth_mm": 2.272216489333845,
+              "p90_depth_mm": 7.925128405588642,
+              "rgb_mae": 0.08894512332458512,
+              "rgb_psnr_db": 18.29884118154871
+            },
+            "geometry_own": {
+              "count": 12289,
+              "median_mm": 2.312141513506949,
+              "p90_mm": 8.63187904645211
+            },
+            "geometry_common_pair": {
+              "count": 12283,
+              "median_mm": 2.3116974691123615,
+              "p90_mm": 8.635128275539499
+            },
+            "geometry_common_all": {
+              "count": 12033,
+              "median_mm": 2.298781719388021,
+              "p90_mm": 8.395788937658118
+            }
+          },
+          "affine": {
+            "own": {
+              "valid": 12456,
+              "admitted": 11916,
+              "coverage": 0.9566473988439307,
+              "state_counts_full_grid": {
+                "0": 395,
+                "1": 638,
+                "2": 7540,
+                "3": 10627,
+                "4": 0
+              },
+              "median_depth_mm": 2.288010660581513,
+              "p90_depth_mm": 8.151901956925695,
+              "rgb_mae": 0.08752663935983405,
+              "rgb_psnr_db": 18.41259986359268
+            },
+            "common_pair": {
+              "valid": 11621,
+              "admitted": 11621,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 395,
+                "1": 638,
+                "2": 7540,
+                "3": 10627,
+                "4": 0
+              },
+              "median_depth_mm": 2.2855389152139916,
+              "p90_depth_mm": 8.055065249838233,
+              "rgb_mae": 0.0882579748858003,
+              "rgb_psnr_db": 18.366535106562257
+            },
+            "common_all": {
+              "valid": 11294,
+              "admitted": 11294,
+              "coverage": 1,
+              "state_counts_full_grid": {
+                "0": 395,
+                "1": 638,
+                "2": 7540,
+                "3": 10627,
+                "4": 0
+              },
+              "median_depth_mm": 2.267354244676362,
+              "p90_depth_mm": 7.831720694056835,
+              "rgb_mae": 0.0883452860322503,
+              "rgb_psnr_db": 18.43447562568629
+            },
+            "geometry_own": {
+              "count": 12445,
+              "median_mm": 2.314274739838973,
+              "p90_mm": 8.184129565610046
+            },
+            "geometry_common_pair": {
+              "count": 12283,
+              "median_mm": 2.313010802733606,
+              "p90_mm": 8.162230723364635
+            },
+            "geometry_common_all": {
+              "count": 12033,
+              "median_mm": 2.300884259324676,
+              "p90_mm": 8.029950844496806
+            }
+          }
+        }
+      }
+    }
+  },
+  "derived": {
+    "8": {
+      "admission_net": 26,
+      "affine_only_admitted": 201,
+      "constant_only_admitted": 175,
+      "geometry_net": 93,
+      "common_pair_p90_delta_mm": 0.0932906387833281,
+      "common_pair_psnr_delta_db": -0.0528745588863444,
+      "geometry_common_pair_p90_delta_mm": 0.0969604481687032,
+      "hit_ray_delta": 427,
+      "chart_count_vs_fitted_samples": 45.390357317670095
+    },
+    "16": {
+      "admission_net": 78,
+      "affine_only_admitted": 295,
+      "constant_only_admitted": 217,
+      "geometry_net": 156,
+      "common_pair_p90_delta_mm": -0.2843851519637184,
+      "common_pair_psnr_delta_db": 0.1350652209735621,
+      "geometry_common_pair_p90_delta_mm": -0.47289755217486373,
+      "hit_ray_delta": 532,
+      "chart_count_vs_fitted_samples": 95.45345188284519
+    }
+  }
+}

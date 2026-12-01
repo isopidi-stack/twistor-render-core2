@@ -1,0 +1,3 @@
+# Step21D — exact nested additive spline chart feasibility
+
+See engine/STEP21C_STEP21D_WORKSTATION.md. Same Step21B fitting samples, axes, split and support. Extend affine by two fixed midpoint hinge functions, exact five-coefficient rational least squares, affine fallback for singular Gram matrix. Exact SSE and normal-equation checks, serialized residual replay, same internal validation masks and full-rank cohort. No target180 data, ray queries, full KAN or physical qualification. Four pinned inputs: Step6, patches, original charts8/charts16 gzip. Actual Python execution pending. Run selftest.py then spline_charts.py --step6 --patches --charts8 --charts16 --out. Fresh directory, existing Python311; keep private outputs, share report.json.
