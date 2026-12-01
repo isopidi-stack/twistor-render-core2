@@ -1,0 +1,20 @@
+{
+  "total": 200,
+  "counts": {
+    "plane": 1,
+    "parallel miss": 1,
+    "coincident": 1,
+    "clip": 1,
+    "empty clip": 1,
+    "point domain": 1,
+    "outer break multi-hit": 1,
+    "knot tangent": 1,
+    "inner break multi-hit": 1,
+    "clamped tail": 1,
+    "partial coincidence": 1,
+    "rational frame incidence": 1,
+    "branch oracle parity": 128,
+    "exact root substitution": 60
+  },
+  "scope": "Exact represented rational piecewise-affine graphs, finite closed ray domain, clamped spline model. Synthetic controls; independent branch enumeration for one hidden node. No fit to real capture or physical uncertainty proof."
+}

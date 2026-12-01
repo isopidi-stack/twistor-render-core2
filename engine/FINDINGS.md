@@ -55,3 +55,6 @@ Read [STEP11_WORKSTATION.md](STEP11_WORKSTATION.md). Exact rational KAN and dyad
 
 ## Step 12 results / Step 13 continuation (2026-12-01)
 Read [STEP12_WORKSTATION.md](STEP12_WORKSTATION.md). On 6618 common admitted crop rays, no-conflict p90 55.67079 -> 8.49554mm (6.55x), strict 8.09934mm; coverage trade-off and RGB preference retained. 225422 samples have both support and conflict. Owner reports baseline prediction hash parity with Step11; binaries not independently rehashed. Next [Step13 fixed-policy robustness protocol](../research/STEP13/README.md) reuses unchanged Step12 code for six remaining target views. All folds development, not blind validation. No engine changes or private data publication.
+
+## Step13 / Step14 continuation (2026-12-01)
+[Step13 evidence](STEP13_WORKSTATION.md): both policies improve median/p90 depth and RGB on common rays in 7/7 development folds; 42005 common, no-conflict median fold P90 ratio 6.36x. Source binaries not independently rehashed. [Step14](../research/STEP14/README.md) exact rational piecewise-affine KAN ray solver prepared, 200 synthetic checks passed. Private real active-patch replay pending, not physical or held-out validation. Core unchanged; preserve all residuals and data.
