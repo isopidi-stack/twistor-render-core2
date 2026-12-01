@@ -52,3 +52,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step18 results / Step19 continuation (2026-12-01)
 [Step18–19](STEP18_STEP19_WORKSTATION.md): reported original array/union parity, 15/23 additional admissions, negligible common error changes. Uploaded report is Step17; Step18 terminal transcription, binary rehash unavailable. [Step19](../research/STEP19/README.md) adaptive subset clipping, fixed empirical thickness thresholds, separate gate diagnostics, no incidence combination, no candidate search. Actual Python execution pending. Preserve all original histories and old executables.
+
+## Step19 results / Step20 continuation (2026-12-01)
+[Step19–20](STEP19_STEP20_WORKSTATION.md): adaptive support mixed, color PSNR lower; original band 6204/6222 unresolved RGB-only, 14 width-only, 4 both. Baseline report parity and gate accounting verified, binary access unavailable. [Step20](../research/STEP20/README.md) fixed original Step17 geometry, separate width-pass depth and nearest-angular-view color; new cohort scored separately. Python execution pending; original histories and core preserved.

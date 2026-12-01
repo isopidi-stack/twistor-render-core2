@@ -1,0 +1,497 @@
+{
+  "source_commit": "e301bf9bf7594d12324b9b75ddeff3cceafd0ba6",
+  "evidence": "Uploaded Step19 parsed report, reconciled aggregates; no independent binary rehash or Step19 terminal log",
+  "report": {
+    "scope": "Exact subset re-clipping of enumerated Step17 intervals; residual-adaptive square footprint only; approximate original broadphase, heuristic display, development holdout, no physical bounds.",
+    "input_sha256": {
+      "step6": "be9420d0ae3b87c7638f4f8e766013437cd2e39972551b72b912d5748735e571",
+      "r3d": "61a24fe02c08a18f69f039c8fd96bb701fae004971ab452bf074d7daf522862b",
+      "patches": "213d9209c1305c6b5e480b1f63f7e5e23f7480657891bb1f1c1c3e692266ec36",
+      "history": "2f27a7f0bf77d9b6f8d3c942bfbd43d6c72cc7ac4bbff09ead569ce24b352874",
+      "square_zero": "662e356d48b778accd0c1da7c748849ab7ebad389087373d0c7afeeabf1d8758",
+      "square_band": "9b619762300add69ffa2a343aae069280914ee32285d08621ca79bcb48373c2b",
+      "extrema": "4ff6199c257708e4ded570e2c03b840b292274d0e80985e8fbd9077a2e447806"
+    },
+    "baseline_array_parity": true,
+    "baseline_interval_parity": true,
+    "queries": 19200,
+    "target": 180,
+    "rule": "normal width <=0.10mm:2mm; <=0.25mm:1.5mm; otherwise 1mm",
+    "patch_halfwidth_counts": {
+      "1.0": 56323,
+      "1.5": 249452,
+      "2.0": 974265
+    },
+    "adaptive_history_sha256": "29f83bd77b3b5da23da318af19ec32fae161609283a3d3b9251d99aa4c839b92",
+    "prediction_sha256": {
+      "square_zero": "0702e613fa09c80f03f174ad8b0eff615077cea5d3b68c59e330b35755a3e601",
+      "square_band": "45793c63965e074ce5a72956b198be688ef5ca69dab3c4e82dded472e3833e92"
+    },
+    "interval_stats": {
+      "baseline": {
+        "square_zero": {
+          "rays_with_components": 18909,
+          "rays_with_disconnected_union": 18862,
+          "max_components": 324,
+          "total_patch_intervals": 1181656
+        },
+        "square_band": {
+          "rays_with_components": 18912,
+          "rays_with_disconnected_union": 16876,
+          "max_components": 23,
+          "total_patch_intervals": 1198879
+        }
+      },
+      "adaptive": {
+        "square_zero": {
+          "rays_with_components": 18856,
+          "rays_with_disconnected_union": 18777,
+          "max_components": 303,
+          "total_patch_intervals": 1114266
+        },
+        "square_band": {
+          "rays_with_components": 18869,
+          "rays_with_disconnected_union": 16854,
+          "max_components": 23,
+          "total_patch_intervals": 1129508
+        }
+      }
+    },
+    "changed_intervals": {
+      "square_zero": 67390,
+      "square_band": 77349
+    },
+    "removed_intervals": {
+      "square_zero": 67390,
+      "square_band": 69371
+    },
+    "gate_reason_labels": [
+      "no_hit",
+      "pass",
+      "width_only",
+      "rgb_only",
+      "both",
+      "overflow"
+    ],
+    "variants": {
+      "square_zero": {
+        "foreground_admission_gained": 106,
+        "foreground_admission_lost": 64,
+        "full_grid_gate_transition": [
+          [
+            291,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            52,
+            12573,
+            0,
+            79,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            213,
+            0,
+            5991,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "crop_gate_transition": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7744,
+            0,
+            64,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            106,
+            0,
+            4540,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7808,
+          "coverage": 0.6268464996788696,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5768610255972604,
+          "p90_depth_mm": 9.802217352147387,
+          "rgb_mae": 0.09366305484929613,
+          "rgb_psnr_db": 17.751097610280198
+        },
+        "adaptive_own": {
+          "valid": 12456,
+          "admitted": 7850,
+          "coverage": 0.630218368657675,
+          "state_counts_full_grid": {
+            "0": 344,
+            "1": 6070,
+            "2": 7649,
+            "3": 5137,
+            "4": 0
+          },
+          "median_depth_mm": 2.5585592100251797,
+          "p90_depth_mm": 9.811000324663587,
+          "rgb_mae": 0.09486754376838857,
+          "rgb_psnr_db": 17.571041055046404
+        },
+        "baseline_common": {
+          "valid": 7744,
+          "admitted": 7744,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 291,
+            "1": 6205,
+            "2": 7658,
+            "3": 5046,
+            "4": 0
+          },
+          "median_depth_mm": 2.5744365624439105,
+          "p90_depth_mm": 9.782059719247494,
+          "rgb_mae": 0.0937930291876464,
+          "rgb_psnr_db": 17.734252007631063
+        },
+        "adaptive_common": {
+          "valid": 7744,
+          "admitted": 7744,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 344,
+            "1": 6070,
+            "2": 7649,
+            "3": 5137,
+            "4": 0
+          },
+          "median_depth_mm": 2.5561502247980483,
+          "p90_depth_mm": 9.8067496025304,
+          "rgb_mae": 0.09469105735635294,
+          "rgb_psnr_db": 17.56678617051325
+        }
+      },
+      "square_band": {
+        "foreground_admission_gained": 112,
+        "foreground_admission_lost": 61,
+        "full_grid_gate_transition": [
+          [
+            288,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            42,
+            12568,
+            0,
+            80,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            217,
+            0,
+            5986,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "crop_gate_transition": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7733,
+            0,
+            61,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            4539,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "baseline_own": {
+          "valid": 12456,
+          "admitted": 7794,
+          "coverage": 0.6257225433526011,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.588865076915081,
+          "p90_depth_mm": 9.806872832551198,
+          "rgb_mae": 0.09348287903460084,
+          "rgb_psnr_db": 17.773874958664045
+        },
+        "adaptive_own": {
+          "valid": 12456,
+          "admitted": 7845,
+          "coverage": 0.6298169556840078,
+          "state_counts_full_grid": {
+            "0": 331,
+            "1": 6076,
+            "2": 7665,
+            "3": 5128,
+            "4": 0
+          },
+          "median_depth_mm": 2.573489794374384,
+          "p90_depth_mm": 9.75685002945526,
+          "rgb_mae": 0.09455441765986065,
+          "rgb_psnr_db": 17.606913158099346
+        },
+        "baseline_common": {
+          "valid": 7733,
+          "admitted": 7733,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 288,
+            "1": 6222,
+            "2": 7657,
+            "3": 5033,
+            "4": 0
+          },
+          "median_depth_mm": 2.5839384490159434,
+          "p90_depth_mm": 9.765440615918287,
+          "rgb_mae": 0.09356629995350775,
+          "rgb_psnr_db": 17.764761227546963
+        },
+        "adaptive_common": {
+          "valid": 7733,
+          "admitted": 7733,
+          "coverage": 1,
+          "state_counts_full_grid": {
+            "0": 331,
+            "1": 6076,
+            "2": 7665,
+            "3": 5128,
+            "4": 0
+          },
+          "median_depth_mm": 2.5704955893258163,
+          "p90_depth_mm": 9.765440615918287,
+          "rgb_mae": 0.09438379532481929,
+          "rgb_psnr_db": 17.603745831967196
+        }
+      }
+    }
+  },
+  "derived": {
+    "square_zero": {
+      "full_grid_baseline_gate_counts": [
+        291,
+        12704,
+        0,
+        6205,
+        0,
+        0
+      ],
+      "full_grid_adaptive_gate_counts": [
+        344,
+        12786,
+        0,
+        6070,
+        0,
+        0
+      ],
+      "crop_baseline_gate_counts": [
+        2,
+        7808,
+        0,
+        4646,
+        0,
+        0
+      ],
+      "crop_adaptive_gate_counts": [
+        2,
+        7850,
+        0,
+        4604,
+        0,
+        0
+      ],
+      "net_admission": 42,
+      "common_median_delta_mm": -0.018286337645862183,
+      "common_p90_delta_mm": 0.024689883282906777,
+      "common_psnr_delta_db": -0.16746583711781327,
+      "rgb_only_fraction_of_baseline_unresolved": 1,
+      "removed_fraction": 0.0570301339814633
+    },
+    "square_band": {
+      "full_grid_baseline_gate_counts": [
+        288,
+        12690,
+        14,
+        6204,
+        4,
+        0
+      ],
+      "full_grid_adaptive_gate_counts": [
+        331,
+        12793,
+        7,
+        6069,
+        0,
+        0
+      ],
+      "crop_baseline_gate_counts": [
+        1,
+        7794,
+        14,
+        4643,
+        4,
+        0
+      ],
+      "crop_adaptive_gate_counts": [
+        1,
+        7845,
+        7,
+        4603,
+        0,
+        0
+      ],
+      "net_admission": 51,
+      "common_median_delta_mm": -0.01344285969012704,
+      "common_p90_delta_mm": 0,
+      "common_psnr_delta_db": -0.16101539557976707,
+      "rgb_only_fraction_of_baseline_unresolved": 0.9971070395371263,
+      "removed_fraction": 0.05786322055853844
+    }
+  }
+}
