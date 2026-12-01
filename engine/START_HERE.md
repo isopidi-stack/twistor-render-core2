@@ -37,3 +37,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step16 results / Step17 continuation (2026-12-01)
 [Step16–17](STEP16_STEP17_WORKSTATION.md): 1280040 planar disks, common 7544 matched rays: median 2.76780 -> 2.56077mm, P90 9.30845 -> 9.99697mm, PSNR -0.24911dB; mixed result. Step12 baseline reported digest and metrics parity, binary rehash unavailable. [Step17](../research/STEP17/README.md) isolates empirical normal residual band vs zero width on same tangent square and preserves exact enumerated interval histories. 34610 translated membership/endpoint checks passed; actual Python execution pending. No core changes, no private data publication.
+
+## Step17 results / Step18 continuation (2026-12-01)
+[Step17–18 evidence and design](STEP17_STEP18_WORKSTATION.md): 7731 common rays, thickness essentially neutral for prediction error; max disconnected components 324 -> 23, not physical identity or speedup. Report/log parsed parity, binary rehash unavailable. [Step18](../research/STEP18/README.md) exact incidence classification with original front-local preference and grazing fallback; requires original display array parity before scoring. Actual Python execution pending. No historical executable change or private data publication.
