@@ -25,3 +25,6 @@ The engine is one mathematical API, not an assertion that the complete earlier r
 Sources of proof and replay: ../research, ../paoha, ../docs/INVARIANTS.md, MATH.md, selftest.js, FINDINGS.md. Old publication caveats in ../docs/PUBLICATION_STATUS.md are still binding. No deletion of historical evidence, no claim that missing large archives are on GitHub.
 
 Latest owner Step8 workstation report (see STEP8_WORKSTATION.md): floating local frames and Morton anchor representation executed; exact rational atlas integration and complete replay remain open. No new core code.
+
+## 2026-12-01 Step 9–10 and Step 11 update
+Read [STEP9_STEP10_AUDIT.md](STEP9_STEP10_AUDIT.md) before continuing. Real captured object visualized via experimental all-view Python atlas; KAN selected 56/7285 eligible patches but net +1357 B normal-height cost. Frame180 color holdout is geometry-contaminated; raster splats are baseline, not native Argon. Exact original-observation archive incomplete. New [Step11 lab](../research/STEP11/README.md) prepared for exact atlas audit and calibrated six-view raw-sample ray query. Python execution pending. All core code, historical evidence and certification locks unchanged.

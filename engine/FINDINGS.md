@@ -46,3 +46,6 @@ See [STEP8_WORKSTATION.md](STEP8_WORKSTATION.md) and [STEP8_REPORTED.json](STEP8
 
 ## Windows reproduction update (2026-12-01)
 Owner reports successful Node.js v26.13.1 execution of the full 2,747-assertion reference suite and 5x5 demo (25 admitted, zero unresolved, PPM written). See [WINDOWS_VALIDATION.md](WINDOWS_VALIDATION.md) for scope and [WINDOWS_REPORTED.json](WINDOWS_REPORTED.json) for reconciled results. The previous workstation execution blocker is closed for this reported finite suite only; independent audit, full shoe atlas and commercial qualification remain open. Original code and historical result text unchanged.
+
+## 2026-12-01 Step 9–10 and Step 11 update
+Read [STEP9_STEP10_AUDIT.md](STEP9_STEP10_AUDIT.md) before continuing. Real captured object visualized via experimental all-view Python atlas; KAN selected 56/7285 eligible patches but net +1357 B normal-height cost. Frame180 color holdout is geometry-contaminated; raster splats are baseline, not native Argon. Exact original-observation archive incomplete. New [Step11 lab](../research/STEP11/README.md) prepared for exact atlas audit and calibrated six-view raw-sample ray query. Python execution pending. All core code, historical evidence and certification locks unchanged.
