@@ -1,0 +1,41 @@
+{
+  "patches": 56,
+  "vertical_queries": 12713,
+  "rounded_height_mismatches": 0,
+  "vertical_band_failures": 0,
+  "wide_oblique_controls": 168,
+  "wide_oblique_failures": 0,
+  "boundary_reference_mismatches": 0,
+  "disconnected_wide_oblique_sets": 24,
+  "max_wide_oblique_intervals": 2,
+  "absolute_unrounded_height_mm": {
+    "median": 0.04875721878092561,
+    "p90": 0.24709079499605902,
+    "p99": 1.2609930321928897,
+    "max": 2.9069335781948427
+  },
+  "fixed_symmetric_band_counts": [
+    {
+      "mm": 0.1,
+      "count": 9261
+    },
+    {
+      "mm": 0.25,
+      "count": 11458
+    },
+    {
+      "mm": 0.5,
+      "count": 12116
+    },
+    {
+      "mm": 1,
+      "count": 12499
+    },
+    {
+      "mm": 2,
+      "count": 12701
+    }
+  ],
+  "scope": "In-sample model residual extrema; no physical coverage or sensor uncertainty bound. Rectangular UV extent, all-view historical fit; local diagnostic rays, not camera novel views.",
+  "input_sha256": "259adc6248033f970e993c36824b6667d517a2fd2b6943837ee5b5241056697f"
+}

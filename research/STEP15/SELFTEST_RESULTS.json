@@ -1,0 +1,17 @@
+{
+  "total": 4617,
+  "counts": {
+    "vertical": 1,
+    "coincident": 1,
+    "parallel miss": 1,
+    "chart clip": 1,
+    "empty clip": 1,
+    "point domain": 1,
+    "zero width": 1,
+    "inverted rejection": 1,
+    "disconnected bands": 1,
+    "boundary oracle parity": 256,
+    "point membership": 4352
+  },
+  "scope": "Exact rational model-band preimage; alternate offset-surface solver shares Step14 graph implementation; finite synthetic controls, not independent physical bounds."
+}

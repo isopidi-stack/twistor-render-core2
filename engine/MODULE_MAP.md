@@ -37,3 +37,6 @@ Read [STEP12_WORKSTATION.md](STEP12_WORKSTATION.md). On 6618 common admitted cro
 
 ## Step13 / Step14 continuation (2026-12-01)
 [Step13 evidence](STEP13_WORKSTATION.md): both policies improve median/p90 depth and RGB on common rays in 7/7 development folds; 42005 common, no-conflict median fold P90 ratio 6.36x. Source binaries not independently rehashed. [Step14](../research/STEP14/README.md) exact rational piecewise-affine KAN ray solver prepared, 200 synthetic checks passed. Private real active-patch replay pending, not physical or held-out validation. Core unchanged; preserve all residuals and data.
+
+## Step14–15 update (2026-12-01)
+Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Windows passed 200 controls, all 12713 vertical and 56 oblique; private ASCII export SHA256 independently matched, published replay and separate direct rational evaluator reproduced all heights. [Step15](../research/STEP15/README.md) exact model-band preimage: 4617 synthetic controls and real in-sample 12713 vertical +168 wide oblique controls passed; 24 oblique sets disconnected. Unrounded model height p90 .24709mm, max 2.90693mm; exact representation not physical accuracy. Physical bounds/held-out graph fitting remain open. Core unchanged, private data not published.
