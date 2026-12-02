@@ -88,3 +88,6 @@ Read [STEP14_STEP15_WORKSTATION.md](STEP14_STEP15_WORKSTATION.md). Step14 Window
 
 ## Step21C results / Step21D continuation (2026-12-01)
 [Step21C–D](STEP21C_STEP21D_WORKSTATION.md): four continuous chart ray models, 11294 common admissions, zero overflows. 16mm affine 95.66% coverage/18.413dB own, common pair improves P90 8.339->8.055mm; 8mm affine no matched improvement. Report/log parsed parity, binary rehash unavailable. [Step21D](../research/STEP21D/README.md) nested exact additive midpoint hinges, same training/support, rank fallback and serialized residual replay, no target180 or ray queries. Python execution pending. Preserve all old executables and private data.
+
+## Step21D results / Step21E continuation (2026-12-02)
+[Step21D–E](STEP21D_STEP21E_WORKSTATION.md): exact spline P90 improves ~20% on same internal validation samples, but 16mm max148.468mm contributes48.56% of total squared error. Retain negative result. Report/log and prior affine parity, binary rehash unavailable. [Step21E](../research/STEP21E/README.md) exact 0.5mm uniform correction guard, SSE order, serialized recovery, original diagnostic parity and private tail localization; no target180 or ray query. Python execution pending. Preserve old executables and private data.
