@@ -1,5 +1,10 @@
 # Research handoff — 2026-11-30
 
+## Latest exploratory checkpoint — 3PNN1 (2026-12-05)
+
+[3PNN1 — 3Penrose Nul Network 1](../research/3PNN1/README.md): **Penrose in. Penrose throughout. Penrose out.** Native connected ray field, spectral information geometry, dependency-preserving optical transport, bounded multiview feasibility and real mug RGB-only baseline. Current restart: decoded training RGB-D export pending; no further abstract milestone or KAN before integration. Historical engine and formal certification unchanged.
+
+
 ## Mission
 Build a native CP^3 mathematical engine and later a product/company/brand, with clean mathematical modules and rendering/application libraries above them. Truth before marketing; preserve geometry, not merely coordinates. Python reference first; C/C++ and optional GPU implementation later. No speed targets. Preserve negative results, exact source and numerical observations. Keep original Argon and formal certification separate.
 

@@ -1,5 +1,10 @@
 # Recovery anchor — read first in a new chat
 
+## Latest exploratory checkpoint — 3PNN1 (2026-12-05)
+
+[3PNN1 — 3Penrose Nul Network 1](../research/3PNN1/README.md): **Penrose in. Penrose throughout. Penrose out.** Native connected ray field, spectral information geometry, dependency-preserving optical transport, bounded multiview feasibility and real mug RGB-only baseline. Current restart: decoded training RGB-D export pending; no further abstract milestone or KAN before integration. Historical engine and formal certification unchanged.
+
+
 Mission: native CP3/Gr(2,4) mathematical reference engine, truth before pixels. Do not optimize speed at the expense of precision or information. No compulsory triangles, raster Z-buffer or geometric voxelization. Geometry is authoritative; images are observer outputs. Preserve generator chains, input bytes, residuals, unquantized histories, bounds and explicit unresolved state. Penrose is credited for twistor incidence geometry, not claimed to endorse this implementation. Classical correlations are not quantum entanglement. No claim that an RGB photo uniquely determines geometry. Original Argon and Gate 9J.1 are separate.
 
 1. Read README.md and MATH.md. Canonical convention for new core X=H(x)-tI, omega=iX pi, J offdiag. Historical H+tI requires explicit boundary conversion. Rigid quaternion M,N have A in BOTH diagonal blocks, no extra n. Distinguish real events from spatial anchor slices, adjoint from inverse, physical gauge from observer equivalence, reference frame loop from curvature.
