@@ -1,5 +1,10 @@
 # Recovery anchor — read first in a new chat
 
+## Governing pause checkpoint — 2026-12-06
+
+**Mug11 completed within exploratory scope; Mug12 paused, not started.** Main research restart: [RESUME_MUG12.md](../research/3PNN1/RESUME_MUG12.md). All earlier checkpoints below are historical; the RGB-D export is complete. 12-view real mug: outer-hull IoU84.07%; 63.85% positive depth support, only10.78% single narrow saved interval; local relational packing and winding results retained. Separate KAN–SKA proposal only. No certification changes.
+
+
 ## Latest exploratory checkpoint — 3PNN1 (2026-12-05)
 
 [3PNN1 — 3Penrose Nul Network 1](../research/3PNN1/README.md): **Penrose in. Penrose throughout. Penrose out.** Native connected ray field, spectral information geometry, dependency-preserving optical transport, bounded multiview feasibility and real mug RGB-only baseline. Current restart: decoded training RGB-D export pending; no further abstract milestone or KAN before integration. Historical engine and formal certification unchanged.

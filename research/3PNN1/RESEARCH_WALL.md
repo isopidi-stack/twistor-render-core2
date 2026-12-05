@@ -1,5 +1,10 @@
 # 3PNN1 research wall
 
+## Governing pause checkpoint — 2026-12-06
+
+**Mug11 completed within exploratory scope; Mug12 paused, not started.** Main research restart: [RESUME_MUG12.md](RESUME_MUG12.md). All earlier checkpoints below are historical; the RGB-D export is complete. 12-view real mug: outer-hull IoU84.07%; 63.85% positive depth support, only10.78% single narrow saved interval; local relational packing and winding results retained. Separate KAN–SKA proposal only. No certification changes.
+
+
 Current status: THEORY_CHECKPOINT_PUBLISHED / RGBD_TRAINING_EXPORT_PENDING / INTEGRATION_OPEN.
 
 - NN01: 50 rays, 80 edges, 25 supplied event correspondences; no unknown-link discovery.

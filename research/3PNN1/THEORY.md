@@ -1,5 +1,10 @@
 # 3PNN1 — 3Penrose Nul Network 1
 
+## Governing pause checkpoint — 2026-12-06
+
+**Mug11 completed within exploratory scope; Mug12 paused, not started.** Main research restart: [RESUME_MUG12.md](RESUME_MUG12.md). All earlier checkpoints below are historical; the RGB-D export is complete. 12-view real mug: outer-hull IoU84.07%; 63.85% positive depth support, only10.78% single narrow saved interval; local relational packing and winding results retained. Separate KAN–SKA proposal only. No certification changes.
+
+
 **Ad veritatem. Penrose in. Penrose throughout. Penrose out.**
 
 Owner naming and research preservation checkpoint: 2026-12-05. This is the current exploratory Core2 theoretical model, not a merged production engine or formal Gate 9J.1 certification. Historical NN01–05 and Mug01–02 remain distinct experiments. No new numerical tests are claimed by this publication.

@@ -1,5 +1,10 @@
 # 3PNN1 — 3Penrose Nul Network 1
 
+## Governing pause checkpoint — 2026-12-06
+
+**Mug11 completed within exploratory scope; Mug12 paused, not started.** Main research restart: [RESUME_MUG12.md](RESUME_MUG12.md). All earlier checkpoints below are historical; the RGB-D export is complete. 12-view real mug: outer-hull IoU84.07%; 63.85% positive depth support, only10.78% single narrow saved interval; local relational packing and winding results retained. Separate KAN–SKA proposal only. No certification changes.
+
+
 **Penrose in. Penrose throughout. Penrose out.**  
 Owner checkpoint 2026-12-05 · Ad veritatem · Exploratory Core2 only.
 
